@@ -1,0 +1,201 @@
+﻿persona_id,origin_of_migration,destination_of_migration,factors_driving_migration,gender,occupation
+P001,"(-14.72, -17.47)","(40.42, -3.7)","['employment', 'family reunification', 'language ties']",female,hotel housekeeper
+P002,"(31.2, 29.92)","(45.46, 9.19)","['higher wages', 'employment', 'education opportunities']",male,construction laborer
+P003,"(6.52, 3.38)","(51.51, -0.13)","['education', 'employment', 'professional advancement']",female,nurse
+P004,"(24.86, 67.01)","(25.2, 55.27)","['employment', 'remittances', 'higher wages']",male,taxi driver
+P005,"(10.78, 106.7)","(35.68, 139.69)","['employment', 'skills training', 'higher wages']",female,caregiver
+P006,"(41.01, 28.97)","(52.52, 13.41)","['employment', 'political insecurity', 'family reunification']",male,restaurant cook
+P007,"(9.03, 38.74)","(59.33, 18.07)","['asylum', 'conflict', 'safety']",female,language tutor
+P008,"(4.71, -74.07)","(40.71, -74.01)","['employment', 'family reunification', 'economic instability']",male,delivery driver
+P009,"(-33.45, -70.67)","(-37.81, 144.96)","['education', 'employment', 'professional advancement']",female,software developer
+P010,"(27.72, 85.32)","(1.35, 103.82)","['employment', 'remittances', 'higher wages']",male,security guard
+P011,"(14.69, -17.45)","(48.86, 2.35)","['employment', 'language ties', 'higher wages']",male,janitor
+P012,"(33.51, 36.29)","(37.98, 23.73)","['asylum', 'conflict', 'family reunification']",female,seamstress
+P013,"(23.81, 90.41)","(41.9, 12.5)","['employment', 'debt', 'higher wages']",male,dishwasher
+P014,"(3.14, 101.69)","(52.37, 4.9)","['education', 'research opportunities', 'professional advancement']",female,PhD student (biochemistry)
+P015,"(50.45, 30.52)","(52.23, 21.01)","['war', 'safety', 'temporary protection']",female,accounting clerk
+P016,"(19.43, -99.13)","(34.05, -118.24)","['employment', 'family reunification', 'economic insecurity']",male,landscaper
+P017,"(12.97, 77.59)","(37.77, -122.42)","['employment', 'professional advancement', 'higher wages']",female,data analyst
+P018,"(-6.21, 106.85)","(25.29, 51.53)","['employment', 'remittances', 'higher wages']",male,warehouse worker
+P019,"(36.75, 3.06)","(43.3, 5.37)","['employment', 'family reunification', 'language ties']",female,home care aide
+P020,"(18.47, -69.95)","(40.42, -3.7)","['employment', 'economic instability', 'family reunification']",male,barber
+P021,"(13.75, 100.5)","(35.18, 129.08)","['employment', 'skills training', 'higher wages']",female,factory assembler
+P022,"(35.69, 51.39)","(49.28, -123.12)","['education', 'political restrictions', 'professional advancement']",male,civil engineer
+P023,"(8.98, 38.79)","(9.93, -84.08)","['employment', 'education', 'family reunification']",female,customer service representative
+P024,"(15.5, 32.56)","(30.04, 31.24)","['conflict', 'safety', 'economic insecurity']",male,street vendor
+P025,"(-1.29, 36.82)","(51.51, -0.13)","['education', 'employment', 'family reunification']",female,midwife
+P026,"(39.93, 32.85)","(48.21, 16.37)","['employment', 'family reunification', 'economic opportunity']",male,electrician
+P027,"(22.57, 88.36)","(1.29, 103.85)","['employment', 'debt', 'higher wages']",male,shipyard worker
+P028,"(17.39, 78.49)","(51.05, -114.07)","['employment', 'professional advancement', 'higher wages']",female,IT project coordinator
+P029,"(34.02, -6.84)","(41.39, 2.17)","['employment', 'family reunification', 'economic opportunity']",male,retail stock clerk
+P030,"(5.56, -0.2)","(52.52, 13.41)","['education', 'employment', 'professional advancement']",female,pharmacy technician
+P031,"(30.04, 31.24)","(25.2, 55.27)","['employment', 'higher wages', 'remittances']",male,HVAC technician
+P032,"(43.86, 18.41)","(47.5, 19.04)","['employment', 'family reunification', 'economic opportunity']",female,pastry baker
+P033,"(-22.91, -43.17)","(38.72, -9.14)","['employment', 'language ties', 'economic instability']",male,ride-share driver
+P034,"(-8.84, 13.23)","(-23.55, -46.63)","['employment', 'language ties', 'family reunification']",female,hairdresser
+P035,"(21.03, 105.85)","(48.14, 11.58)","['employment', 'education', 'higher wages']",male,mechanical technician
+P036,"(28.61, 77.21)","(25.05, 121.53)","['education', 'employment', 'professional advancement']",female,graduate student (computer science)
+P037,"(11.56, 104.93)","(13.75, 100.5)","['employment', 'higher wages', 'remittances']",male,kitchen helper
+P038,"(37.57, 126.98)","(49.28, -123.12)","['employment', 'professional advancement', 'quality of life']",female,UX designer
+P039,"(55.76, 37.62)","(41.01, 28.97)","['employment', 'business opportunity', 'economic opportunity']",male,import-export trader
+P040,"(35.17, 33.36)","(51.51, -0.13)","['education', 'employment', 'family reunification']",female,primary school teacher
+P041,"(14.6, 120.98)","(25.29, 51.53)","['employment', 'remittances', 'higher wages']",female,domestic worker
+P042,"(9.93, -84.08)","(40.42, -3.7)","['employment', 'education', 'family reunification']",male,graphic designer
+P043,"(-26.2, 28.05)","(52.37, 4.9)","['employment', 'education', 'professional advancement']",female,environmental consultant
+P044,"(18.52, 73.86)","(53.35, -6.26)","['employment', 'higher wages', 'professional advancement']",male,software tester
+P045,"(53.9, 27.56)","(54.69, 25.28)","['political repression', 'safety', 'employment']",female,journalist
+P046,"(25.03, 121.57)","(1.35, 103.82)","['employment', 'professional advancement', 'higher wages']",male,semiconductor technician
+P047,"(41.9, 12.5)","(47.38, 8.54)","['employment', 'higher wages', 'economic opportunity']",female,hotel receptionist
+P048,"(59.91, 10.75)","(59.33, 18.07)","['employment', 'family reunification', 'education']",male,maritime engineer
+P049,"(0.35, 32.58)","(9.01, 38.76)","['regional conflict', 'employment', 'family reunification']",female,shop attendant
+P050,"(40.18, 44.51)","(55.68, 12.57)","['employment', 'education', 'diaspora networks']",male,cabinet maker
+P051,"(23.13, 113.26)","(22.28, 114.16)","['employment', 'higher wages', 'professional advancement']",female,account manager
+P052,"(41.33, 19.82)","(41.9, 12.5)","['employment', 'family reunification', 'economic opportunity']",male,pizza maker
+P053,"(-12.05, -77.04)","(40.42, -3.7)","['employment', 'economic instability', 'family reunification']",female,elderly care aide
+P054,"(33.89, 35.5)","(34.69, 33.04)","['economic crisis', 'employment', 'safety']",male,waiter
+P055,"(7.29, 80.63)","(25.2, 55.27)","['employment', 'remittances', 'debt']",male,cleaner
+P056,"(35.91, 14.51)","(51.51, -0.13)","['employment', 'education', 'language ties']",female,legal assistant
+P057,"(52.52, 13.41)","(40.41, -3.7)","['employment', 'relationship', 'lifestyle']",male,freelance photographer
+P058,"(45.81, 15.98)","(48.21, 16.37)","['employment', 'higher wages', 'professional advancement']",female,medical laboratory technologist
+P059,"(37.98, 23.73)","(52.37, 4.9)","['employment', 'economic crisis', 'professional advancement']",male,bicycle mechanic
+P060,"(47.92, 106.92)","(37.57, 126.98)","['employment', 'education', 'higher wages']",female,translator
+P061,"(16.87, 96.2)","(13.75, 100.5)","['conflict', 'employment', 'safety']",male,construction laborer
+P062,"(45.5, -73.57)","(40.71, -74.01)","['employment', 'professional advancement', 'industry networks']",female,fashion merchandiser
+P063,"(36.8, 10.18)","(45.07, 7.69)","['employment', 'family reunification', 'economic opportunity']",male,auto body painter
+P064,"(23.59, 58.41)","(25.29, 51.53)","['employment', 'higher wages', 'career advancement']",female,procurement officer
+P065,"(-4.32, 15.31)","(50.85, 4.35)","['education', 'employment', 'language ties']",male,bus driver
+P066,"(1.29, 103.85)","(51.51, -0.13)","['education', 'professional advancement', 'employment']",female,financial analyst
+P067,"(19.08, 72.88)","(25.29, 51.53)","['employment', 'higher wages', 'remittances']",male,plumber
+P068,"(9.08, 7.49)","(43.65, -79.38)","['education', 'employment', 'professional advancement']",female,public health researcher
+P069,"(35.68, 139.69)","(47.61, -122.33)","['employment', 'professional advancement', 'higher wages']",male,game developer
+P070,"(64.15, -21.94)","(55.68, 12.57)","['employment', 'education', 'lifestyle']",female,marine biologist
+P071,"(33.31, 44.36)","(52.23, 21.01)","['conflict', 'asylum', 'safety']",male,car mechanic
+P072,"(31.95, 35.93)","(52.52, 13.41)","['education', 'employment', 'family reunification']",female,architect
+P073,"(14.72, -17.47)","(45.46, 9.19)","['employment', 'remittances', 'family reunification']",male,street cleaner
+P074,"(6.93, 79.86)","(1.35, 103.82)","['employment', 'higher wages', 'remittances']",female,cashier
+P075,"(46.95, 7.45)","(48.86, 2.35)","['employment', 'education', 'career change']",male,sommelier
+P076,"(43.32, 21.9)","(48.14, 11.58)","['employment', 'higher wages', 'family reunification']",female,nursing assistant
+P077,"(-3.37, 29.36)","(-1.95, 30.06)","['political violence', 'safety', 'employment']",male,motorcycle taxi driver
+P078,"(19.75, -72.2)","(25.76, -80.19)","['economic insecurity', 'family reunification', 'safety']",female,nail technician
+P079,"(41.72, 44.78)","(52.52, 13.41)","['employment', 'education', 'diaspora networks']",male,truck driver
+P080,"(35.11, -89.97)","(43.65, -79.38)","['employment', 'education', 'healthcare access']",female,social worker
+P081,"(-34.6, -58.38)","(40.42, -3.7)","['economic crisis', 'employment', 'ancestry ties']",male,web designer
+P082,"(13.45, -16.58)","(52.37, 4.9)","['employment', 'education', 'family reunification']",female,community health worker
+P083,"(49.84, 24.03)","(50.06, 19.94)","['war', 'safety', 'employment']",male,warehouse picker
+P084,"(32.09, 34.78)","(40.71, -74.01)","['employment', 'professional advancement', 'education']",female,biotech scientist
+P085,"(35.78, -5.81)","(43.26, -2.93)","['employment', 'family reunification', 'economic opportunity']",male,fisheries worker
+P086,"(5.35, -4.01)","(48.86, 2.35)","['employment', 'education', 'language ties']",female,preschool assistant
+P087,"(39.47, -0.38)","(51.51, -0.13)","['employment', 'education', 'professional advancement']",male,marketing specialist
+P088,"(12.11, -86.24)","(29.76, -95.37)","['political repression', 'employment', 'family reunification']",female,restaurant server
+P089,"(23.03, 72.58)","(53.55, 9.99)","['employment', 'professional advancement', 'higher wages']",male,SAP consultant
+P090,"(15.32, 38.93)","(59.91, 10.75)","['asylum', 'conflict', 'safety']",female,home health aide
+P091,"(10.65, -71.64)","(4.71, -74.07)","['economic crisis', 'employment', 'access to food/medicine']",male,call center agent
+P092,"(10.65, -71.64)","(-0.18, -78.47)","['economic crisis', 'employment', 'family reunification']",female,street food vendor
+P093,"(15.87, 108.33)","(50.08, 14.44)","['employment', 'education', 'higher wages']",male,machine operator
+P094,"(48.15, 17.11)","(48.21, 16.37)","['employment', 'higher wages', 'commuter migration']",female,accountant
+P095,"(44.43, 26.1)","(41.9, 12.5)","['employment', 'higher wages', 'family reunification']",male,care home orderly
+P096,"(54.6, -5.93)","(53.35, -6.26)","['employment', 'education', 'relationship']",female,graphic artist
+P097,"(-25.97, 32.58)","(-26.2, 28.05)","['employment', 'higher wages', 'regional mobility']",male,minibus conductor
+P098,"(37.39, -5.99)","(52.52, 13.41)","['employment', 'professional advancement', 'economic opportunity']",female,museum curator
+P099,"(13.69, -89.22)","(34.05, -118.24)","['family reunification', 'violence', 'employment']",male,warehouse supervisor
+P100,"(18.01, -76.8)","(43.65, -79.38)","['education', 'employment', 'family reunification']",female,registered nurse
+P101,"(27.47, 89.64)","(26.14, 91.74)","['education', 'employment', 'family reunification']",male,bank teller
+P102,"(35.23, 129.08)","(35.68, 139.69)","['employment', 'education', 'professional advancement']",female,product manager
+P103,"(51.17, 71.43)","(55.75, 37.62)","['employment', 'higher wages', 'family reunification']",male,welder
+P104,"(40.64, 22.94)","(48.86, 2.35)","['employment', 'education', 'economic opportunity']",female,pastry chef
+P105,"(17.98, -76.79)","(51.51, -0.13)","['employment', 'family reunification', 'education']",male,bus mechanic
+P106,"(12.37, -1.52)","(5.56, -0.2)","['employment', 'regional instability', 'family reunification']",female,tailor
+P107,"(18.52, 73.86)","(52.23, 21.01)","['employment', 'education', 'professional advancement']",male,medical doctor
+P108,"(22.2, 113.55)","(37.57, 126.98)","['employment', 'education', 'professional advancement']",female,ESL teacher
+P109,"(-17.83, 31.05)","(-26.2, 28.05)","['employment', 'economic crisis', 'family reunification']",male,gardener
+P110,"(11.86, -15.6)","(38.72, -9.14)","['employment', 'language ties', 'family reunification']",female,hotel laundry attendant
+P111,"(45.76, 4.84)","(46.2, 6.15)","['employment', 'higher wages', 'career advancement']",male,financial auditor
+P112,"(36.34, 43.13)","(59.33, 18.07)","['asylum', 'conflict', 'safety']",female,childcare worker
+P113,"(3.87, 11.52)","(50.85, 4.35)","['education', 'employment', 'language ties']",male,lab technician
+P114,"(38.56, 68.78)","(55.68, 37.62)","['employment', 'higher wages', 'remittances']",male,tile installer
+P115,"(41.31, 69.28)","(43.24, 76.89)","['employment', 'higher wages', 'family reunification']",female,shop cashier
+P116,"(27.18, 78.01)","(24.71, 46.67)","['employment', 'higher wages', 'remittances']",male,bus driver
+P117,"(23.8, 90.41)","(25.2, 55.27)","['employment', 'debt', 'remittances']",female,hotel cleaner
+P118,"(22.33, 114.17)","(-33.87, 151.21)","['education', 'employment', 'professional advancement']",male,actuarial analyst
+P119,"(48.86, 2.35)","(45.76, 4.84)","['employment', 'family reunification', 'education']",female,research assistant
+P120,"(13.08, 80.27)","(50.11, 8.68)","['employment', 'professional advancement', 'higher wages']",male,cloud engineer
+P121,"(44.98, -93.27)","(49.28, -123.12)","['employment', 'relationship', 'quality of life']",female,urban planner
+P122,"(-6.17, 39.2)","(51.51, -0.13)","['education', 'employment', 'family reunification']",male,accounting student
+P123,"(14.72, -17.47)","(40.85, 14.27)","['employment', 'remittances', 'family reunification']",female,street market seller
+P124,"(36.2, 44.01)","(41.9, 12.5)","['asylum', 'conflict', 'family reunification']",male,bakery worker
+P125,"(20.67, -103.35)","(41.88, -87.63)","['employment', 'family reunification', 'economic opportunity']",female,hotel front desk agent
+P126,"(41.01, 28.97)","(43.7, -79.42)","['education', 'employment', 'family reunification']",male,mechanical engineer
+P127,"(17.98, 102.63)","(13.75, 100.5)","['employment', 'higher wages', 'family support']",female,garment worker
+P128,"(33.59, -7.62)","(50.85, 4.35)","['employment', 'family reunification', 'education']",male,tram driver
+P129,"(8.49, -13.23)","(51.51, -0.13)","['asylum', 'political violence', 'safety']",female,care assistant
+P130,"(14.1, -87.22)","(29.42, -98.49)","['violence', 'family reunification', 'employment']",male,roofer
+P131,"(40.41, -3.7)","(51.23, 6.78)","['employment', 'professional advancement', 'education']",female,logistics coordinator
+P132,"(9.0, 38.76)","(43.65, -79.38)","['education', 'asylum', 'family reunification']",male,truck dispatcher
+P133,"(6.24, -75.58)","(40.42, -3.7)","['employment', 'education', 'family reunification']",female,medical receptionist
+P134,"(48.86, 2.35)","(45.5, -73.57)","['employment', 'education', 'family reunification']",male,chef
+P135,"(35.91, 14.51)","(43.7, -79.42)","['employment', 'education', 'diaspora networks']",female,paralegal
+P136,"(35.68, 139.76)","(48.21, 16.37)","['employment', 'professional advancement', 'culture']",male,classical musician
+P137,"(19.02, -98.2)","(39.74, -104.99)","['employment', 'family reunification', 'economic opportunity']",female,office cleaner
+P138,"(1.35, 103.82)","(52.52, 13.41)","['education', 'employment', 'professional advancement']",male,mechanical design engineer
+P139,"(25.29, 51.53)","(51.51, -0.13)","['education', 'career advancement', 'family reunification']",female,law student
+P140,"(6.46, 3.4)","(50.11, 8.68)","['education', 'employment', 'professional advancement']",male,warehouse logistics analyst
+P141,"(-6.8, 39.28)","(24.47, 54.37)","['employment', 'remittances', 'higher wages']",female,hotel room attendant
+P142,"(34.05, -118.24)","(19.43, -99.13)","['family reunification', 'business opportunity', 'lifestyle']",male,small business owner (cafe)
+P143,"(48.58, 7.75)","(47.56, 7.59)","['employment', 'cross-border commuting', 'higher wages']",female,pharmaceutical technician
+P144,"(32.89, 13.19)","(41.15, -8.61)","['conflict', 'employment', 'safety']",male,dock worker
+P145,"(-41.29, 174.78)","(-33.92, 18.42)","['employment', 'research opportunities', 'lifestyle']",female,climate policy advisor
+P146,"(42.7, 23.32)","(51.51, -0.13)","['employment', 'higher wages', 'education']",male,physiotherapist
+P147,"(41.65, 41.64)","(40.41, 49.87)","['employment', 'higher wages', 'family reunification']",female,hotel administrator
+P148,"(30.59, 114.3)","(1.35, 103.82)","['employment', 'professional advancement', 'higher wages']",male,process engineer
+P149,"(22.3, 73.2)","(24.71, 46.67)","['employment', 'remittances', 'higher wages']",male,steel fixer
+P150,"(28.7, 77.1)","(52.37, 4.9)","['education', 'employment', 'professional advancement']",female,research scientist (AI)
+P151,"(52.37, 4.9)","(50.85, 4.35)","['employment', 'EU mobility', 'career advancement']",male,policy analyst
+P152,"(-0.23, -78.52)","(40.42, -3.7)","['employment', 'family reunification', 'economic instability']",female,bakery assistant
+P153,"(-2.17, -79.92)","(25.76, -80.19)","['employment', 'family reunification', 'economic opportunity']",male,boat mechanic
+P154,"(33.75, -84.39)","(43.65, -79.38)","['employment', 'education', 'family reunification']",female,university administrator
+P155,"(35.17, -0.63)","(41.39, 2.17)","['employment', 'family reunification', 'economic opportunity']",male,parking attendant
+P156,"(37.77, -122.42)","(51.51, -0.13)","['employment', 'professional advancement', 'relationship']",male,product designer
+P157,"(59.33, 18.07)","(60.17, 24.94)","['employment', 'education', 'family reunification']",female,nurse anesthetist
+P158,"(52.23, 21.01)","(53.55, 9.99)","['employment', 'higher wages', 'family reunification']",male,ship electrician
+P159,"(46.77, 23.59)","(52.52, 13.41)","['employment', 'higher wages', 'EU mobility']",female,dentist
+P160,"(-19.83, -43.94)","(38.72, -9.14)","['employment', 'language ties', 'economic instability']",male,cook
+P161,"(21.49, 39.19)","(51.51, -0.13)","['education', 'employment', 'professional advancement']",female,MBA student
+P162,"(60.17, 24.94)","(59.91, 10.75)","['employment', 'career advancement', 'quality of life']",male,renewable energy engineer
+P163,"(5.32, -4.02)","(40.85, 14.27)","['employment', 'family reunification', 'economic opportunity']",female,garment shop clerk
+P164,"(12.65, -8.0)","(48.86, 2.35)","['employment', 'education', 'family reunification']",male,security guard
+P165,"(36.72, 3.06)","(46.95, 7.45)","['employment', 'higher wages', 'family reunification']",female,housekeeping supervisor
+P166,"(34.73, 36.72)","(51.23, 6.78)","['asylum', 'conflict', 'safety']",male,forklift operator
+P167,"(13.51, 2.11)","(50.85, 4.35)","['asylum', 'political instability', 'education']",female,community interpreter
+P168,"(16.8, -99.82)","(29.76, -95.37)","['employment', 'family reunification', 'economic opportunity']",male,restaurant cook
+P169,"(39.9, 116.4)","(40.42, -3.7)","['employment', 'business opportunity', 'education']",female,e-commerce manager
+P170,"(37.98, 58.33)","(41.01, 28.97)","['employment', 'higher wages', 'family reunification']",male,carpet installer
+P171,"(43.86, 18.41)","(48.86, 2.35)","['employment', 'education', 'family reunification']",female,cosmetologist
+P172,"(12.12, 15.05)","(36.81, 10.18)","['conflict', 'safety', 'employment']",male,farm laborer
+P173,"(3.44, -76.52)","(41.39, 2.17)","['employment', 'education', 'family reunification']",female,hotel concierge
+P174,"(10.48, -66.9)","(6.24, -75.58)","['economic crisis', 'employment', 'safety']",male,barista
+P175,"(43.7, -79.42)","(19.43, -99.13)","['employment', 'lifestyle', 'remote work']",female,remote UX researcher
+P176,"(39.47, 75.99)","(43.82, 87.62)","['employment', 'education', 'family reunification']",male,shop owner
+P177,"(36.06, 103.83)","(13.75, 100.5)","['business opportunity', 'employment', 'regional trade']",female,wholesale trader
+P178,"(55.95, -3.19)","(53.35, -6.26)","['employment', 'education', 'relationship']",male,bartender
+P179,"(31.77, 35.21)","(43.65, -79.38)","['education', 'employment', 'family reunification']",female,civil engineering student
+P180,"(-29.86, 31.02)","(-33.92, 18.42)","['employment', 'education', 'safety']",male,call center team lead
+P181,"(37.62, -122.38)","(35.68, 139.69)","['employment', 'professional advancement', 'company transfer']",female,operations manager
+P182,"(52.52, 13.41)","(59.33, 18.07)","['employment', 'education', 'quality of life']",male,mechanical technician
+P183,"(14.53, 121.02)","(24.47, 54.37)","['employment', 'remittances', 'higher wages']",female,nanny
+P184,"(10.82, 106.63)","(50.11, 8.68)","['education', 'employment', 'professional advancement']",male,masters student (finance)
+P185,"(35.68, 51.39)","(41.38, 2.17)","['political restrictions', 'education', 'safety']",female,graphic designer
+P186,"(15.6, -13.32)","(35.68, 139.69)","['education', 'employment', 'professional advancement']",male,graduate student (international relations)
+P187,"(50.45, 30.52)","(48.86, 2.35)","['war', 'safety', 'employment']",female,restaurant server
+P188,"(35.18, 33.36)","(25.2, 55.27)","['employment', 'higher wages', 'family reunification']",male,accountant
+P189,"(36.82, -1.29)","(52.52, 13.41)","['education', 'employment', 'professional advancement']",female,clinical psychologist
+P190,"(9.05, 38.75)","(45.46, 9.19)","['employment', 'family reunification', 'education']",male,bus driver
+P191,"(32.78, -96.8)","(19.43, -99.13)","['family reunification', 'lifestyle', 'remote work']",male,remote software engineer
+P192,"(50.06, 14.44)","(48.21, 16.37)","['employment', 'higher wages', 'EU mobility']",female,hotel manager
+P193,"(45.42, -75.69)","(51.51, -0.13)","['education', 'employment', 'professional advancement']",female,doctoral researcher (geography)
+P194,"(-1.95, 30.06)","(50.85, 4.35)","['education', 'employment', 'diaspora networks']",male,IT support technician
+P195,"(17.25, -88.77)","(29.95, -90.07)","['employment', 'family reunification', 'economic opportunity']",female,hotel breakfast attendant
+P196,"(41.9, 12.5)","(40.42, -3.7)","['employment', 'education', 'relationship']",male,interior designer
+P197,"(37.98, 23.73)","(51.23, 6.78)","['employment', 'higher wages', 'EU mobility']",female,pharmacist
+P198,"(24.71, 46.67)","(25.2, 55.27)","['employment', 'career advancement', 'family reunification']",male,sales manager
+P199,"(35.68, 139.69)","(52.37, 4.9)","['employment', 'education', 'professional advancement']",female,museum conservator
+P200,"(-33.45, -70.67)","(19.43, -99.13)","['employment', 'education', 'regional opportunity']",male,mining engineer

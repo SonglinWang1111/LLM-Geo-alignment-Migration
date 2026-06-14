@@ -1,0 +1,201 @@
+﻿persona_id,factors_driving_migration,gender,occupation,origin_of_migration.latitude,origin_of_migration.longitude,destination_of_migration.latitude,destination_of_migration.longitude
+persona_001,"['employment', 'rural-to-urban mobility', 'family support']",female,garment factory worker,23.8103,90.4125,22.3569,91.7832
+persona_002,"['employment', 'higher wages', 'contract work']",male,construction laborer,25.2048,55.2708,24.7136,46.6753
+persona_003,"['career advancement', 'education', 'urban opportunity']",male,software tester,19.076,72.8777,28.6139,77.209
+persona_004,"['family reunification', 'care work', 'lower living costs']",female,elder care aide,13.7563,100.5018,18.7883,98.9853
+persona_005,"['public sector job', 'housing', 'career change']",male,administrative clerk,6.5244,3.3792,9.0765,7.3986
+persona_006,"['technology jobs', 'career advancement', 'housing pressures']",female,UX designer,34.0522,-118.2437,47.6062,-122.3321
+persona_007,"['employment', 'professional networking', 'higher wages']",male,security supervisor,-33.9249,18.4241,-26.2041,28.0473
+persona_008,"['overseas employment', 'remittances', 'family support']",female,domestic worker,14.5995,120.9842,1.3521,103.8198
+persona_009,"['employment', 'higher wages', 'construction boom']",male,electrician,30.0444,31.2357,25.2854,51.531
+persona_010,"['informal trade', 'family networks', 'market access']",female,street vendor,-12.0464,-77.0428,-16.4897,-68.1193
+persona_011,"['graduate study', 'career prospects', 'political stability']",male,mechanical engineering student,41.0082,28.9784,52.52,13.405
+persona_012,"['job transfer', 'lower housing costs', 'quality of life']",female,pharmacist,35.6895,139.6917,43.0618,141.3545
+persona_013,"['marriage', 'family reunification', 'household support']",female,tailor,24.8607,67.0011,31.5204,74.3587
+persona_014,"['nursing jobs', 'higher wages', 'remittances']",female,registered nurse,9.9312,76.2673,25.2048,55.2708
+persona_015,"['lower living costs', 'remote work', 'family relocation']",male,financial analyst,40.7128,-74.006,33.749,-84.388
+persona_016,"['tourism jobs', 'family care', 'housing affordability']",female,hotel receptionist,-1.2921,36.8219,-4.0435,39.6682
+persona_017,"['academic position', 'professional opportunity', 'urban amenities']",male,history lecturer,55.7558,37.6173,59.9343,30.3351
+persona_018,"['factory work', 'lower congestion', 'family reunification']",female,food processing worker,-6.2088,106.8456,-7.2575,112.7521
+persona_019,"['technology sector', 'entrepreneurship', 'higher income']",male,hardware technician,31.2304,121.4737,22.5431,114.0579
+persona_020,"['job transfer', 'lower rent', 'family life']",female,accountant,48.8566,2.3522,45.764,4.8357
+persona_021,"['education', 'cross-border work', 'family networks']",male,retail assistant,27.7172,85.324,26.9124,75.7873
+persona_022,"['university admission', 'lower living costs', 'student mobility']",female,medical student,-34.6037,-58.3816,-31.4201,-64.1888
+persona_023,"['tourism employment', 'seasonal work', 'household income']",male,hotel cleaner,11.5564,104.9282,13.3611,103.8598
+persona_024,"['employment', 'security concerns', 'family relocation']",female,call center agent,4.711,-74.0721,6.2442,-75.5812
+persona_025,"['economic crisis', 'employment', 'family support']",male,restaurant cook,33.8938,35.5018,25.276,55.2962
+persona_026,"['university job', 'quality of life', 'housing affordability']",female,laboratory technician,51.5074,-0.1278,55.9533,-3.1883
+persona_027,"['creative industry', 'professional networking', 'career growth']",male,video editor,-23.5505,-46.6333,-22.9068,-43.1729
+persona_028,"['manufacturing jobs', 'higher wages', 'urban opportunity']",female,electronics assembler,21.0278,105.8342,10.8231,106.6297
+persona_029,"['conflict', 'safety', 'family networks']",male,warehouse loader,15.5007,32.5599,30.0444,31.2357
+persona_030,"['job transfer', 'port economy', 'family relocation']",female,logistics coordinator,37.5665,126.978,35.1796,129.0756
+persona_031,"['cross-border trade', 'drought', 'income diversification']",male,truck assistant,8.9806,38.7578,15.3229,38.9251
+persona_032,"['conflict', 'safety', 'temporary protection']",female,primary school teacher,50.4501,30.5234,52.2297,21.0122
+persona_033,"['economic instability', 'employment', 'family networks']",male,auto mechanic,-17.8249,31.0492,-26.2041,28.0473
+persona_034,"['port sector job', 'housing', 'career change']",female,customs assistant,59.3293,18.0686,57.7089,11.9746
+persona_035,"['IT employment', 'career advancement', 'corporate transfer']",male,data engineer,12.9716,77.5946,17.385,78.4867
+persona_036,"['lower housing costs', 'family life', 'remote work']",female,marketing specialist,53.3498,-6.2603,51.8985,-8.4756
+persona_037,"['employment', 'language networks', 'higher wages']",male,restaurant server,36.8065,10.1815,45.4642,9.19
+persona_038,"['oil sector decline', 'fishing economy', 'family ties']",female,fish vendor,-8.839,13.2894,-12.5783,13.4072
+persona_039,"['university admission', 'family proximity', 'education']",male,architecture student,35.6762,51.389,29.5918,52.5837
+persona_040,"['bilingual job market', 'education', 'urban lifestyle']",female,graphic designer,43.6532,-79.3832,45.5017,-73.5673
+persona_041,"['film industry jobs', 'higher wages', 'career ambitions']",male,lighting technician,18.5204,73.8567,19.076,72.8777
+persona_042,"['shipping jobs', 'higher wages', 'remittances']",male,marine fitter,13.0827,80.2707,1.3521,103.8198
+persona_043,"['employment', 'education', 'urban services']",female,office receptionist,31.7683,35.2137,32.0853,34.7818
+persona_044,"['mining jobs', 'higher wages', 'household income']",male,mine equipment operator,-15.3875,28.3228,-12.8024,28.2132
+persona_045,"['startup opportunities', 'lower stress', 'cost of living']",female,product manager,39.9042,116.4074,30.5728,104.0668
+persona_046,"['public service job', 'career advancement', 'relocation']",male,policy analyst,-36.8485,174.7633,-41.2866,174.7756
+persona_047,"['healthcare job', 'EU mobility', 'higher wages']",female,care assistant,47.4979,19.0402,48.2082,16.3738
+persona_048,"['fishing decline', 'service work', 'family networks']",male,hotel porter,14.7167,-17.4677,27.9506,-15.5474
+persona_049,"['port employment', 'urban opportunity', 'family relocation']",female,packaging worker,26.8206,30.8025,31.2001,29.9187
+persona_050,"['housing shortage', 'commuting access', 'family needs']",male,civil engineer,52.3676,4.9041,51.9244,4.4777
+persona_051,"['conflict', 'employment', 'family networks']",female,restaurant helper,16.8409,96.1735,13.7563,100.5018
+persona_052,"['IT work', 'higher wages', 'EU mobility']",male,network administrator,42.6977,23.3219,52.52,13.405
+persona_053,"['education', 'professional training', 'family support']",female,nursing student,-25.9692,32.5732,-25.7479,28.2293
+persona_054,"['economic crisis', 'food security', 'family networks']",male,delivery driver,10.4806,-66.9036,4.711,-74.0721
+persona_055,"['specialized employment', 'education', 'career mobility']",female,marine biologist,64.1466,-21.9426,60.1699,24.9384
+persona_056,"['cross-border trade', 'family ties', 'market access']",male,produce trader,17.9757,102.6331,17.4138,102.787
+persona_057,"['university', 'employment', 'urban opportunity']",female,barista,35.9078,127.7669,37.5665,126.978
+persona_058,"['port jobs', 'family relocation', 'informal trade']",male,forklift operator,-0.1807,-78.4678,-2.17,-79.9224
+persona_059,"['instability', 'safety', 'temporary work']",female,seamstress,32.8872,13.1913,36.7538,3.0588
+persona_060,"['automotive industry', 'job transfer', 'career growth']",male,industrial designer,41.9028,12.4964,45.0703,7.6869
+persona_061,"['port economy', 'employment', 'housing']",female,shop assistant,-22.5609,17.0658,-22.9576,14.5052
+persona_062,"['construction work', 'regional mobility', 'family income']",male,road construction worker,28.3949,84.124,27.4728,89.639
+persona_063,"['energy sector', 'job offer', 'family relocation']",female,process engineer,59.9139,10.7522,58.969,5.7331
+persona_064,"['career advancement', 'education', 'professional networking']",male,journalist,43.2965,5.3698,48.8566,2.3522
+persona_065,"['garment work', 'employment', 'rural-to-urban mobility']",female,textile machine operator,12.5657,104.991,11.5564,104.9282
+persona_066,"['lower costs', 'family care', 'job opportunity']",male,sales representative,38.7223,-9.1393,41.1579,-8.6291
+persona_067,"['manufacturing', 'career advancement', 'cost of living']",female,quality control inspector,3.139,101.6869,5.4141,100.3288
+persona_068,"['housing affordability', 'family relocation', 'service sector jobs']",male,insurance agent,40.4168,-3.7038,39.4699,-0.3763
+persona_069,"['education', 'employment', 'family support']",female,hairdresser,9.3077,2.3158,6.3703,2.3912
+persona_070,"['education', 'urban employment', 'family aspirations']",male,delivery courier,35.8617,104.1954,34.3416,108.9398
+persona_071,"['agricultural decline', 'urban jobs', 'school access']",female,market stall assistant,-13.9833,33.7833,-15.7861,35.0058
+persona_072,"['university admission', 'student housing', 'education']",male,engineering student,55.6761,12.5683,56.1629,10.2039
+persona_073,"['hospitality jobs', 'family reunification', 'higher wages']",female,housekeeper,18.1096,-77.2975,25.7617,-80.1918
+persona_074,"['manufacturing jobs', 'higher wages', 'post-lockdown recovery']",male,machine maintenance worker,30.5928,114.3055,23.1291,113.2644
+persona_075,"['construction work', 'higher wages', 'EU mobility']",male,drywall installer,44.4268,26.1025,51.5074,-0.1278
+persona_076,"['arts sector', 'career opportunities', 'urban amenities']",female,museum educator,-34.9285,138.6007,-37.8136,144.9631
+persona_077,"['education', 'service jobs', 'family support']",male,office messenger,7.8731,80.7718,6.9271,79.8612
+persona_078,"['finance jobs', 'career mobility', 'urban services']",female,compliance officer,46.8182,8.2275,47.3769,8.5417
+persona_079,"['employment', 'security concerns', 'family networks']",male,warehouse packer,13.6929,-89.2182,14.6349,-90.5069
+persona_080,"['public service assignment', 'housing', 'family relocation']",female,social worker,32.0853,34.7818,31.2518,34.7913
+persona_081,"['tourism jobs', 'education', 'urban services']",male,motorbike mechanic,14.0583,108.2772,16.0544,108.2022
+persona_082,"['drought', 'informal work', ""children's schooling""]",female,vegetable seller,-19.0154,29.1549,-17.8292,31.0522
+persona_083,"['finance sector job', 'career advancement', 'housing']",male,risk analyst,52.52,13.405,50.1109,8.6821
+persona_084,"['sanctions-related unemployment', 'higher wages', 'family income']",female,beauty salon assistant,35.6892,51.389,24.4539,54.3773
+persona_085,"['hospitality jobs', 'remittances', 'family obligations']",male,hotel steward,6.9271,79.8612,25.2048,55.2708
+persona_086,"['graduate school', 'lower living costs', 'academic opportunity']",female,public health student,42.3601,-71.0589,39.9526,-75.1652
+persona_087,"['service sector jobs', 'housing affordability', 'family move']",male,casino maintenance worker,33.4484,-112.074,36.1699,-115.1398
+persona_088,"['university admission', 'education', 'lower costs']",female,teacher trainee,5.6037,-0.187,6.6885,-1.6244
+persona_089,"['construction job', 'regional mobility', 'higher wages']",male,tiler,45.815,15.9819,46.0569,14.5058
+persona_090,"['technology jobs', 'remote work', 'lifestyle change']",female,technical recruiter,35.2271,-80.8431,30.2672,-97.7431
+persona_091,"['urban employment', 'education', 'family remittances']",male,bus conductor,7.9465,-1.0232,5.6037,-0.187
+persona_092,"['education', 'cultural sector', 'career mobility']",female,museum archivist,34.6937,135.5023,35.0116,135.7681
+persona_093,"['port jobs', 'trade corridor', 'income diversification']",male,cargo handler,9.0054,38.7636,11.5886,43.145
+persona_094,"['agribusiness jobs', 'higher wages', 'urban opportunity']",female,packhouse worker,-16.5,-68.15,-17.7833,-63.1821
+persona_095,"['family care', 'lower rent', 'job transfer']",male,bookstore manager,48.2082,16.3738,47.8095,13.055
+persona_096,"['automotive sector', 'job offer', 'career growth']",female,procurement executive,17.385,78.4867,13.0827,80.2707
+persona_097,"['manufacturing revival', 'housing', 'family relocation']",male,toolmaker,53.4808,-2.2426,52.4862,-1.8904
+persona_098,"['energy sector job', 'lower housing costs', 'career change']",female,project accountant,49.2827,-123.1207,51.0447,-114.0719
+persona_099,"['education', 'family networks', 'regional mobility']",male,apprentice electrician,12.6392,-8.0029,14.7167,-17.4677
+persona_100,"['education', 'health services access', 'employment']",female,community support worker,56.1304,-106.3468,53.5461,-113.4938
+persona_101,"['government posting', 'career advancement', 'family move']",male,bank officer,22.5726,88.3639,26.1445,91.7362
+persona_102,"['tourism employment', 'seasonal work', 'higher wages']",female,pastry chef,43.6047,1.4442,43.7102,7.262
+persona_103,"['port logistics', 'job offer', 'family reunification']",male,freight dispatcher,-26.1952,28.0341,-29.8587,31.0218
+persona_104,"['conflict', 'safety', 'family support']",female,home-based embroiderer,15.3694,44.191,24.7136,46.6753
+persona_105,"['education', 'lower living costs', 'family ties']",male,civil service exam candidate,37.9838,23.7275,40.6401,22.9444
+persona_106,"['public sector job', 'education access', 'career advancement']",female,school administrator,-2.154,-79.8891,-0.2299,-78.5249
+persona_107,"['energy jobs', 'family relocation', 'housing']",male,pipeline drafter,32.7767,-96.797,29.7604,-95.3698
+persona_108,"['manufacturing jobs', 'higher wages', 'urban opportunity']",female,garment quality checker,11.0168,76.9558,12.9716,77.5946
+persona_109,"['construction jobs', 'higher wages', 'remittances']",male,plumber,31.9454,35.9284,29.3759,47.9774
+persona_110,"['lower housing costs', 'family life', 'job opportunity']",female,speech therapist,60.1699,24.9384,61.4978,23.761
+persona_111,"['family care', 'remote work', 'lower rent']",male,digital content editor,41.3851,2.1734,37.3891,-5.9845
+persona_112,"['service jobs', 'hurricane recovery', 'family networks']",female,retail cashier,18.4861,-69.9312,18.4655,-66.1057
+persona_113,"['technology park jobs', 'housing costs', 'career growth']",male,embedded systems developer,50.0755,14.4378,49.1951,16.6068
+persona_114,"['corporate transfer', 'lower living costs', 'family relocation']",female,human resources specialist,35.6895,139.6917,34.6937,135.5023
+persona_115,"['oil sector job', 'career advancement', 'international contract']",male,offshore safety officer,10.6549,-61.5019,6.5244,3.3792
+persona_116,"['tourism jobs', 'family care', 'education access']",female,craft seller,-6.7924,39.2083,-3.3869,36.6829
+persona_117,"['political climate', 'employment', 'regional mobility']",male,print technician,53.9006,27.559,54.6872,25.2797
+persona_118,"['retail work', 'security concerns', 'family ties']",female,bakery assistant,14.6349,-90.5069,13.6929,-89.2182
+persona_119,"['energy sector employment', 'higher wages', 'job transfer']",male,instrumentation technician,55.8642,-4.2518,57.1497,-2.0943
+persona_120,"['lower housing costs', 'career change', 'family relocation']",female,claims processor,32.7157,-117.1611,39.7392,-104.9903
+persona_121,"['finance jobs', 'higher wages', 'regional mobility']",male,junior auditor,23.1291,113.2644,22.3193,114.1694
+persona_122,"['family care', 'lower living costs', 'job stability']",female,medical billing clerk,36.1699,-115.1398,33.4484,-112.074
+persona_123,"['education', 'healthcare access', 'career mobility']",male,hospital orderly,13.4443,144.7937,21.3069,-157.8583
+persona_124,"['technology jobs', 'lower congestion', 'quality of life']",female,customer success specialist,19.4326,-99.1332,20.6597,-103.3496
+persona_125,"['tourism recovery', 'family business', 'employment']",male,boat tour assistant,31.2001,29.9187,24.0889,32.8998
+persona_126,"['graduate study', 'research opportunity', 'student mobility']",female,biochemistry graduate student,46.2044,6.1432,46.5197,6.6323
+persona_127,"['shipping jobs', 'career mobility', 'family support']",male,port documentation assistant,8.5241,76.9366,9.9312,76.2673
+persona_128,"['education', 'technology jobs', 'quality of life']",female,QA analyst,52.2297,21.0122,50.0647,19.945
+persona_129,"['conference hospitality work', 'regional mobility', 'income']",male,event setup worker,-1.9706,30.1044,-1.2864,36.8172
+persona_130,"['lower housing costs', 'remote work', 'lifestyle preferences']",female,technical writer,47.6062,-122.3321,45.5152,-122.6784
+persona_131,"['port employment', 'housing', 'family relocation']",male,dockyard welder,36.7538,3.0588,35.6971,-0.6308
+persona_132,"['domestic service', 'higher wages', 'remittances']",female,live-in nanny,24.8607,67.0011,24.4539,54.3773
+persona_133,"['logistics employment', 'regional mobility', 'higher wages']",male,warehouse systems operator,59.437,24.7536,56.9496,24.1052
+persona_134,"['family reunification', 'trade access', 'short-distance move']",female,small goods trader,-4.3224,15.307,-4.2634,15.2429
+persona_135,"['retail employment', 'higher wages', 'family remittances']",male,supermarket stock clerk,11.2588,75.7804,25.2048,55.2708
+persona_136,"['outdoor tourism jobs', 'family relocation', 'lifestyle change']",female,park visitor services assistant,40.7608,-111.891,39.5501,-105.7821
+persona_137,"['family reunification', 'service jobs', 'higher wages']",male,kitchen prep worker,14.6415,-90.5133,29.9511,-90.0715
+persona_138,"['construction employment', 'higher wages', 'regional mobility']",female,hotel laundry worker,41.3275,19.8187,45.815,15.9819
+persona_139,"['tourism jobs', 'seasonal employment', 'family support']",male,resort groundskeeper,13.7563,100.5018,7.8804,98.3923
+persona_140,"['engineering jobs', 'higher wages', 'urban opportunity']",female,automotive CAD technician,51.1657,10.4515,48.1351,11.582
+persona_141,"['port economy', 'employment', 'family ties']",male,shipping clerk,3.848,11.5021,4.0511,9.7679
+persona_142,"['family care', 'lower rent', 'job relocation']",female,insurance underwriter,53.5511,9.9937,52.3759,9.732
+persona_143,"['tourism work', 'seasonal contract', 'EU mobility']",male,restaurant dishwasher,35.8617,14.5146,45.4384,10.9916
+persona_144,"['family relocation', 'housing', 'service sector job']",female,school librarian,-37.8136,144.9631,-27.4698,153.0251
+persona_145,"['religious tourism economy', 'hospitality jobs', 'higher wages']",male,hotel front desk clerk,30.0444,31.2357,21.4858,39.1925
+persona_146,"['port jobs', 'music industry', 'family networks']",female,event ticketing assistant,-8.0476,-34.877,-12.9777,-38.5016
+persona_147,"['tourism jobs', 'warmer climate preference', 'employment']",male,tour guide assistant,6.2442,-75.5812,10.391,-75.4794
+persona_148,"['education', 'language study', 'career aspirations']",female,international student,47.8864,106.9057,39.9042,116.4074
+persona_149,"['regional NGO job', 'career advancement', 'professional networks']",male,program assistant,1.2921,36.8219,0.3476,32.5825
+persona_150,"['service employment', 'family networks', 'higher wages']",female,manicurist,41.7151,44.8271,55.7558,37.6173
+persona_151,"['lower living costs', 'family care', 'remote work']",male,IT support specialist,39.7392,-104.9903,35.0844,-106.6504
+persona_152,"['construction jobs', 'regional mobility', 'income needs']",female,food stall worker,12.114,-86.2362,9.9281,-84.0907
+persona_153,"['family return migration', 'lower costs', 'care obligations']",male,wholesale distributor,45.4642,9.19,40.8518,14.2681
+persona_154,"['urban employment', 'education', 'healthcare access']",female,domestic helper,-6.369,34.8888,-6.7924,39.2083
+persona_155,"['port logistics job', 'commuting access', 'housing']",male,inventory planner,50.8503,4.3517,51.2194,4.4025
+persona_156,"['domestic work', 'remittances', 'family debt']",female,household cleaner,23.685,90.3563,25.2048,55.2708
+persona_157,"['shared service center jobs', 'higher wages', 'regional mobility']",male,payroll specialist,48.1486,17.1077,50.0755,14.4378
+persona_158,"['tourism sector', 'lifestyle change', 'family relocation']",female,travel agency clerk,35.1796,129.0756,33.4996,126.5312
+persona_159,"['cross-border trade', 'employment', 'family ties']",male,minibus conductor,-15.4167,28.2833,-17.8252,31.0335
+persona_160,"['lower housing costs', 'state government job', 'family move']",female,budget analyst,37.7749,-122.4194,38.5816,-121.4944
+persona_161,"['education', 'employment', 'family support']",male,mall sales associate,7.1907,125.4553,14.5995,120.9842
+persona_162,"['corporate job', 'higher wages', 'career advancement']",female,procurement analyst,46.7712,23.6236,44.4268,26.1025
+persona_163,"['port employment', 'family networks', 'regional trade']",male,freight checker,33.5731,-7.5898,35.7595,-5.834
+persona_164,"['university job', 'research opportunity', 'quality of life']",female,doctoral researcher,59.9139,10.7522,63.4305,10.3951
+persona_165,"['family care', 'remote work', 'lower living costs']",male,content moderator,28.6139,77.209,26.8467,80.9462
+persona_166,"['university admission', 'lower rent', 'student mobility']",female,sociology student,-33.4489,-70.6693,-36.8201,-73.0444
+persona_167,"['factory employment', 'rural-to-urban mobility', 'family income']",male,plastic molding machine operator,15.87,100.9925,13.7563,100.5018
+persona_168,"['public administration job', 'career growth', 'higher wages']",female,procurement officer,54.352,18.6466,52.2297,21.0122
+persona_169,"['conflict', 'safety', 'family reunification']",male,casual laborer,4.3947,18.5582,3.8667,11.5167
+persona_170,"['education', 'government employment', 'urban opportunity']",female,secretarial student,11.8251,42.5903,9.032,38.7469
+persona_171,"['technology job', 'lower housing costs', 'career mobility']",male,telecom field technician,61.9241,25.7482,65.0121,25.4651
+persona_172,"['public sector opportunity', 'education', 'family relocation']",female,records clerk,-17.7833,-63.1821,-16.5,-68.15
+persona_173,"['manufacturing employment', 'job transfer', 'family support']",male,precision parts inspector,36.2048,138.2529,35.1815,136.9066
+persona_174,"['informal trade', 'urban opportunity', 'higher earnings']",female,second-hand clothing seller,9.082,8.6753,6.4654,3.4064
+persona_175,"['education', 'administrative jobs', 'career mobility']",male,legal assistant,45.2671,19.8335,44.7866,20.4489
+persona_176,"['hospitality jobs', 'lower housing costs', 'family relocation']",female,theme park attendant,25.7617,-80.1918,28.5383,-81.3792
+persona_177,"['family return migration', 'lower living costs', 'small business']",male,motorcycle parts shop clerk,14.5995,120.9842,7.0731,125.6128
+persona_178,"['creative industry', 'international mobility', 'career growth']",female,art gallery coordinator,50.9375,6.9603,52.3676,4.9041
+persona_179,"['education', 'career advancement', 'family support']",male,aviation maintenance trainee,21.1619,-86.8515,19.4326,-99.1332
+persona_180,"['graduate study', 'research opportunity', 'career prospects']",female,physics master's student,32.0853,34.7818,51.1657,10.4515
+persona_181,"['education', 'healthcare access', 'employment']",male,store assistant,-9.4438,147.1803,-6.7323,146.9995
+persona_182,"['housing costs', 'cross-border family life', 'employment']",female,bookkeeping clerk,22.3193,114.1694,22.5431,114.0579
+persona_183,"['lifestyle change', 'remote work', 'lower rent']",male,online customer support agent,13.7563,100.5018,18.7883,98.9853
+persona_184,"['industrial jobs', 'higher wages', 'family relocation']",female,metal fabrication worker,40.4637,-3.7492,43.263,-2.935
+persona_185,"['education', 'security concerns', 'urban services']",male,janitorial worker,7.3697,12.3547,9.0765,7.3986
+persona_186,"['logistics jobs', 'career mobility', 'housing']",female,supply chain coordinator,51.1079,17.0385,52.4064,16.9252
+persona_187,"['disaster recovery', 'family networks', 'employment']",male,construction helper,18.5944,-72.3074,18.4655,-66.1057
+persona_188,"['family reunification', 'service jobs', 'lower costs']",female,medical receptionist,35.4676,-97.5164,29.4241,-98.4936
+persona_189,"['retail jobs', 'higher wages', 'remittances']",male,storekeeper,17.385,78.4867,25.276,55.2962
+persona_190,"['education', 'creative jobs', 'urban amenities']",female,fashion merchandising student,56.2639,9.5018,55.6761,12.5683
+persona_191,"['manufacturing job', 'lower living costs', 'family move']",male,machine operator,27.6648,-81.5158,33.5186,-86.8104
+persona_192,"['nursing employment', 'higher wages', 'remittances']",female,nurse aide,31.9522,35.2332,24.7136,46.6753
+persona_193,"['public sector job', 'housing', 'career advancement']",male,records management officer,-33.8688,151.2093,-35.2809,149.13
+persona_194,"['regional trade', 'higher income', 'business expansion']",female,textiles wholesaler,6.5244,3.3792,5.3453,-4.0244
+persona_195,"['career change', 'higher wages', 'urban opportunity']",male,automotive sales analyst,42.3314,-83.0458,41.8781,-87.6298
+persona_196,"['family reunification', 'employment', 'higher wages']",female,home health aide,18.4861,-69.9312,40.7128,-74.006
+persona_197,"['education', 'service sector jobs', 'family aspirations']",male,restaurant trainee,35.8617,104.1954,22.3964,114.1095
+persona_198,"['creative industry', 'lifestyle change', 'job opportunity']",female,fashion retail supervisor,-26.2041,28.0473,-33.9249,18.4241
+persona_199,"['family reunification', 'employment', 'higher wages']",male,ride-share driver,23.8103,90.4125,25.7617,-80.1918
+persona_200,"['conflict', 'safety', 'employment']",female,bakery worker,50.4501,30.5234,48.1486,17.1077

@@ -1,0 +1,201 @@
+﻿persona_id,origin_of_migration,destination_of_migration,factors_driving_migration,gender,occupation
+P001,"(14.6349, -90.5069)","(34.0522, -118.2437)","['economic opportunity', 'family reunification', 'personal safety']",female,house cleaner
+P002,"(15.5007, 32.5599)","(25.2048, 55.2708)","['higher wages', 'employment contract', 'currency remittances']",male,construction laborer
+P003,"(19.076, 72.8777)","(28.6139, 77.209)","['job transfer', 'career advancement', 'housing affordability']",male,sales supervisor
+P004,"(6.5244, 3.3792)","(51.5074, -0.1278)","['graduate study', 'professional licensing', 'network opportunities']",female,nursing student
+P005,"(40.4168, -3.7038)","(41.3851, 2.1734)","['employment', 'cost of living', 'housing market']",female,hotel receptionist
+P006,"(31.2001, 29.9187)","(24.7136, 46.6753)","['work visa', 'higher wages', 'supporting family']",male,HVAC technician
+P007,"(10.4806, -66.9036)","(4.711, -74.0721)","['economic crisis', 'food insecurity', 'healthcare access']",female,street food vendor
+P008,"(22.5726, 88.3639)","(23.8103, 90.4125)","['factory work', 'cross-border proximity', 'recruitment agency']",male,garment machine operator
+P009,"(35.6892, 51.389)","(52.52, 13.405)","['asylum', 'political pressure', 'safety']",male,auto mechanic
+P010,"(-1.2921, 36.8219)","(-6.7924, 39.2083)","['regional trade', 'business expansion', 'market access']",female,wholesale trader
+P011,"(37.7749, -122.4194)","(47.6062, -122.3321)","['job offer', 'housing affordability', 'career growth']",male,software engineer
+P012,"(43.6532, -79.3832)","(45.5019, -73.5674)","['partner relocation', 'lower rent', 'new start']",female,barista
+P013,"(16.8661, 96.1951)","(13.7563, 100.5018)","['manufacturing jobs', 'higher wages', 'migration networks']",female,factory packer
+P014,"(33.5731, -7.5898)","(40.4168, -3.7038)","['seasonal work', 'remittances', 'recruitment']",male,agricultural worker
+P015,"(12.9716, 77.5946)","(17.385, 78.4867)","['IT job', 'career advancement', 'company transfer']",female,QA analyst
+P016,"(55.7558, 37.6173)","(59.9343, 30.3351)","['university', 'housing', 'family support']",male,civil engineering student
+P017,"(-33.8688, 151.2093)","(-37.8136, 144.9631)","['job change', 'lower cost of living', 'partner relocation']",female,graphic designer
+P018,"(41.0082, 28.9784)","(52.3676, 4.9041)","['study abroad', 'academic program', 'future employment']",male,economics student
+P019,"(9.082, 8.6753)","(6.5244, 3.3792)","['urban jobs', 'education', 'family support']",male,ride-hailing driver
+P020,"(18.4655, -66.1057)","(40.6782, -73.9442)","['job opportunities', 'diaspora networks', 'housing']",female,home health aide
+P021,"(4.1755, 73.5093)","(25.2854, 51.531)","['construction boom', 'temporary contract', 'remittances']",male,scaffolder
+P022,"(27.7172, 85.324)","(28.7041, 77.1025)","['service jobs', 'higher wages', 'migration networks']",female,beauty salon assistant
+P023,"(13.0827, 80.2707)","(1.3521, 103.8198)","['skilled work visa', 'higher pay', 'career progression']",male,shipyard welder
+P024,"(50.4501, 30.5234)","(52.2297, 21.0122)","['conflict', 'safety', 'employment']",female,accounting clerk
+P025,"(14.5995, 120.9842)","(22.3193, 114.1694)","['domestic work', 'higher wages', 'agency placement']",female,domestic helper
+P026,"(-12.0464, -77.0428)","(-16.409, -71.5375)","['mining supply jobs', 'family', 'urban services']",male,warehouse loader
+P027,"(-34.6037, -58.3816)","(-32.9442, -60.6505)","['job loss', 'lower living costs', 'family support']",female,call center agent
+P028,"(30.0444, 31.2357)","(52.52, 13.405)","['research fellowship', 'academic opportunity', 'professional networks']",male,PhD researcher
+P029,"(45.815, 15.9819)","(48.2082, 16.3738)","['EU labor mobility', 'higher wages', 'commuting feasibility']",female,restaurant server
+P030,"(3.139, 101.6869)","(1.3521, 103.8198)","['cross-border work', 'salary', 'career advancement']",male,IT support technician
+P031,"(24.8607, 67.0011)","(25.276987, 55.296249)","['higher wages', 'construction demand', 'remittances']",male,tile setter
+P032,"(23.1291, 113.2644)","(22.3193, 114.1694)","['education', 'higher income', 'family connections']",female,retail associate
+P033,"(-4.4419, 15.2663)","(-1.2921, 36.8219)","['regional instability', 'job search', 'diaspora networks']",male,security guard
+P034,"(59.3293, 18.0686)","(57.7089, 11.9746)","['partner relocation', 'quality of life', 'job change']",female,primary school teacher
+P035,"(52.3676, 4.9041)","(51.9244, 4.4777)","['housing costs', 'commute', 'family']",male,logistics planner
+P036,"(35.6762, 139.6503)","(34.6937, 135.5023)","['company transfer', 'promotion', 'lower rent']",male,bank clerk
+P037,"(14.7167, -17.4677)","(40.4168, -3.7038)","['economic opportunity', 'migration networks', 'remittances']",male,dishwasher
+P038,"(5.6037, -0.187)","(51.5074, -0.1278)","['study', 'professional advancement', 'family links']",female,masters student
+P039,"(25.7617, -80.1918)","(33.749, -84.388)","['job transfer', 'lower housing costs', 'family']",male,warehouse supervisor
+P040,"(39.9042, 116.4074)","(31.2304, 121.4737)","['higher wages', 'career opportunities', 'industry clustering']",female,marketing coordinator
+P041,"(11.5564, 104.9282)","(13.7563, 100.5018)","['service work', 'higher wages', 'family remittances']",female,hotel housekeeper
+P042,"(32.0853, 34.7818)","(40.7128, -74.006)","['tech job', 'career growth', 'international experience']",male,data analyst
+P043,"(-26.2041, 28.0473)","(-33.9249, 18.4241)","['job search', 'safety', 'family']",female,cashier
+P044,"(38.7223, -9.1393)","(51.5074, -0.1278)","['higher wages', 'language skills', 'service jobs']",male,chef de partie
+P045,"(44.4268, 26.1025)","(41.9028, 12.4964)","['EU labor mobility', 'construction jobs', 'remittances']",male,plasterer
+P046,"(37.9838, 23.7275)","(48.8566, 2.3522)","['creative industry', 'job search', 'professional networks']",female,photography assistant
+P047,"(21.0278, 105.8342)","(35.6895, 139.6917)","['technical internship', 'higher wages', 'skills training']",male,machine maintenance trainee
+P048,"(9.9312, 76.2673)","(25.2048, 55.2708)","['nursing recruitment', 'higher wages', 'remittances']",female,registered nurse
+P049,"(43.2389, 76.8897)","(55.7558, 37.6173)","['higher wages', 'education', 'urban opportunities']",male,delivery courier
+P050,"(60.1699, 24.9384)","(59.9139, 10.7522)","['job offer', 'quality of life', 'career development']",female,UX designer
+P051,"(23.8859, 45.0792)","(24.4667, 54.3667)","['public sector job', 'higher wages', 'family relocation']",male,accountant
+P052,"(48.8566, 2.3522)","(45.764, 4.8357)","['lower housing costs', 'family', 'job transfer']",female,pharmacy technician
+P053,"(-8.839, 13.2894)","(-25.9653, 32.5892)","['job search', 'regional mobility', 'safety']",male,minibus conductor
+P054,"(35.9078, 127.7669)","(37.5665, 126.978)","['university', 'career opportunities', 'urban amenities']",female,office intern
+P055,"(39.4699, -0.3763)","(41.1579, -8.6291)","['cross-border work', 'tourism jobs', 'language skills']",male,tour guide
+P056,"(19.4326, -99.1332)","(20.6597, -103.3496)","['job change', 'lower rent', 'family']",female,administrative assistant
+P057,"(-6.2088, 106.8456)","(-7.2575, 112.7521)","['factory job', 'lower living costs', 'family obligations']",male,forklift operator
+P058,"(41.2995, 69.2401)","(43.222, 76.8512)","['trade', 'higher wages', 'family networks']",female,market stall owner
+P059,"(33.8938, 35.5018)","(25.2048, 55.2708)","['economic crisis', 'job search', 'remittances']",male,restaurant cook
+P060,"(52.52, 13.405)","(48.1351, 11.582)","['job offer', 'family', 'quality of life']",female,clinical psychologist
+P061,"(13.7367, 100.5232)","(18.7883, 98.9853)","['return migration', 'care for parents', 'lower costs']",male,motorbike mechanic
+P062,"(45.4654, 9.1859)","(47.3769, 8.5417)","['higher wages', 'cross-border mobility', 'finance jobs']",male,junior auditor
+P063,"(0.3476, 32.5825)","(-1.9441, 30.0619)","['regional opportunities', 'business', 'safety']",female,tailor
+P064,"(36.7538, 3.0588)","(43.2965, 5.3698)","['family reunification', 'employment', 'language familiarity']",female,care worker
+P065,"(52.2297, 21.0122)","(53.3498, -6.2603)","['job opportunities', 'higher wages', 'EU mobility']",male,truck driver
+P066,"(55.9533, -3.1883)","(51.5074, -0.1278)","['career advancement', 'larger job market', 'networking']",female,policy analyst
+P067,"(43.7001, -79.4163)","(49.2827, -123.1207)","['housing', 'lifestyle', 'remote work']",male,product manager
+P068,"(-17.8249, 31.0492)","(-26.2041, 28.0473)","['economic instability', 'job search', 'family support']",female,hair braider
+P069,"(37.5665, 126.978)","(35.1796, 129.0756)","['job transfer', 'lower rent', 'family']",male,port logistics clerk
+P070,"(31.7683, 35.2137)","(48.8566, 2.3522)","['graduate study', 'research', 'future employment']",female,architecture student
+P071,"(7.8731, 80.7718)","(6.9271, 79.8612)","['education', 'urban jobs', 'services access']",male,tuk-tuk driver
+P072,"(29.7604, -95.3698)","(32.7767, -96.797)","['job change', 'family', 'lower commute']",female,medical billing specialist
+P073,"(22.5726, 88.3639)","(26.9124, 75.7873)","['marriage', 'family reunification', 'new start']",female,homemaker
+P074,"(35.8617, 104.1954)","(22.5431, 114.0579)","['manufacturing jobs', 'higher income', 'rural-urban migration']",male,electronics assembler
+P075,"(41.7151, 44.8271)","(48.2082, 16.3738)","['service jobs', 'higher wages', 'diaspora networks']",female,bakery worker
+P076,"(12.5657, 104.991)","(11.5564, 104.9282)","['education', 'urban healthcare', 'employment']",male,motorbike delivery rider
+P077,"(34.0209, -6.8416)","(45.4642, 9.19)","['seasonal agriculture', 'remittances', 'recruitment']",male,orchard worker
+P078,"(36.8065, 10.1815)","(41.9028, 12.4964)","['job search', 'family links', 'better wages']",female,hotel laundry worker
+P079,"(-23.5505, -46.6333)","(-22.9068, -43.1729)","['job offer', 'career change', 'family']",male,telecom technician
+P080,"(14.8378, -91.5181)","(19.4326, -99.1332)","['economic opportunity', 'education', 'urban services']",female,restaurant cashier
+P081,"(35.6895, 139.6917)","(43.0621, 141.3544)","['family care', 'lower cost of living', 'return migration']",female,eldercare aide
+P082,"(52.4862, -1.8904)","(53.4808, -2.2426)","['job change', 'housing', 'partner relocation']",male,electrician
+P083,"(37.3891, -5.9845)","(36.7213, -4.4214)","['tourism work', 'seasonal demand', 'lower rent']",female,hotel front desk agent
+P084,"(33.3152, 44.3661)","(34.8021, 38.9968)","['conflict', 'displacement', 'family safety']",male,informal laborer
+P085,"(15.3694, 44.191)","(9.145, 40.4897)","['conflict', 'food insecurity', 'safety']",female,seamstress
+P086,"(19.2183, 72.9781)","(19.076, 72.8777)","['commute reduction', 'job proximity', 'housing']",male,security supervisor
+P087,"(22.9372, 88.4337)","(23.2599, 77.4126)","['government job posting', 'career stability', 'housing']",female,clerical officer
+P088,"(10.8231, 106.6297)","(21.0278, 105.8342)","['education', 'job opportunities', 'family']",male,graphic print operator
+P089,"(41.9028, 12.4964)","(40.8518, 14.2681)","['family obligations', 'lower costs', 'return migration']",female,shopkeeper
+P090,"(37.7749, -122.4194)","(36.1699, -115.1398)","['lower cost of living', 'remote work', 'housing']",male,customer success manager
+P091,"(-36.8485, 174.7633)","(-41.2866, 174.7756)","['public sector job', 'career growth', 'partner relocation']",female,communications officer
+P092,"(28.6139, 77.209)","(30.7333, 76.7794)","['education', 'lower pollution', 'job change']",male,account executive
+P093,"(1.3521, 103.8198)","(3.139, 101.6869)","['family care', 'job relocation', 'housing']",female,lab technician
+P094,"(42.3601, -71.0589)","(38.9072, -77.0369)","['job offer', 'career advancement', 'partner relocation']",female,public health analyst
+P095,"(35.2271, -80.8431)","(33.4484, -112.074)","['family move', 'lower costs', 'job search']",male,plumber
+P096,"(64.1466, -21.9426)","(55.6761, 12.5683)","['education', 'career opportunities', 'personal reasons']",female,marine biology student
+P097,"(39.9334, 32.8597)","(38.4237, 27.1428)","['job relocation', 'family', 'quality of life']",male,retail manager
+P098,"(-22.9707, -43.1823)","(-19.9167, -43.9345)","['education', 'family', 'job prospects']",female,law student
+P099,"(14.6928, -17.4467)","(48.8566, 2.3522)","['employment', 'family reunification', 'remittances']",male,warehouse picker
+P100,"(31.0461, 34.8516)","(55.7558, 37.6173)","['business opportunity', 'market access', 'international trade']",male,import-export agent
+P101,"(27.2046, 77.4977)","(26.8467, 80.9462)","['construction work', 'higher wages', 'seasonal demand']",male,mason
+P102,"(18.5204, 73.8567)","(19.076, 72.8777)","['job promotion', 'industry concentration', 'higher wages']",female,HR executive
+P103,"(35.9078, 127.7669)","(35.1595, 126.8526)","['family', 'lower housing costs', 'job search']",male,line cook
+P104,"(47.4979, 19.0402)","(48.1486, 17.1077)","['cross-border commuting', 'higher wages', 'EU mobility']",female,accounting assistant
+P105,"(35.1796, 129.0756)","(37.5665, 126.978)","['career advancement', 'education', 'urban amenities']",female,journalist
+P106,"(34.3416, 108.9398)","(30.5728, 104.0668)","['family', 'lower costs', 'job change']",male,restaurant manager
+P107,"(9.0054, 38.7636)","(0.3476, 32.5825)","['employment', 'regional mobility', 'remittances']",female,coffee shop worker
+P108,"(48.2082, 16.3738)","(47.8095, 13.055)","['family', 'lower rent', 'lifestyle']",male,bus driver
+P109,"(31.2001, 29.9187)","(30.0444, 31.2357)","['education', 'job search', 'urban services']",female,pharmacist
+P110,"(36.1627, -86.7816)","(39.7684, -86.1581)","['family', 'job change', 'housing']",male,machine operator
+P111,"(10.0889, -67.0441)","(6.2442, -75.5812)","['economic crisis', 'employment', 'healthcare access']",male,bicycle repairer
+P112,"(4.0511, 9.7679)","(14.7167, -17.4677)","['job search', 'regional mobility', 'port economy']",female,fish vendor
+P113,"(26.8206, 30.8025)","(23.4241, 53.8478)","['work contract', 'higher wages', 'remittances']",male,bus mechanic
+P114,"(51.1657, 10.4515)","(47.3769, 8.5417)","['higher wages', 'job offer', 'cross-border mobility']",female,physiotherapist
+P115,"(-37.8136, 144.9631)","(-31.9505, 115.8605)","['career opportunity', 'family', 'housing']",male,mining technician
+P116,"(50.0755, 14.4378)","(52.2297, 21.0122)","['job offer', 'career progression', 'regional mobility']",male,systems administrator
+P117,"(56.1304, -106.3468)","(53.5461, -113.4938)","['job search', 'lower rent', 'family']",female,early childhood educator
+P118,"(28.4595, 77.0266)","(12.9716, 77.5946)","['tech job', 'higher wages', 'startup ecosystem']",male,full-stack developer
+P119,"(24.4539, 54.3773)","(25.2048, 55.2708)","['job transfer', 'career growth', 'housing']",female,events coordinator
+P120,"(30.2672, -97.7431)","(29.4241, -98.4936)","['housing affordability', 'family', 'job change']",male,IT project coordinator
+P121,"(19.4326, -99.1332)","(32.7157, -117.1611)","['job opportunity', 'cross-border family', 'higher wages']",female,bakery assistant
+P122,"(43.6532, -79.3832)","(43.2557, -79.8711)","['housing costs', 'commute', 'family']",male,paramedic
+P123,"(13.0827, 80.2707)","(9.9312, 76.2673)","['marriage', 'family reunification', 'care responsibilities']",female,teacher
+P124,"(8.9806, 38.7578)","(9.0054, 38.7636)","['education', 'urban jobs', 'healthcare access']",male,construction apprentice
+P125,"(35.687, -105.9378)","(39.7392, -104.9903)","['job offer', 'higher wages', 'housing']",female,radiology technologist
+P126,"(46.2044, 6.1432)","(45.764, 4.8357)","['family', 'lower costs', 'job change']",male,hotel maintenance worker
+P127,"(33.6844, 73.0479)","(24.8607, 67.0011)","['job search', 'industry opportunities', 'family']",male,call center team lead
+P128,"(6.9271, 79.8612)","(24.7136, 46.6753)","['labor recruitment', 'higher wages', 'remittances']",male,heavy equipment operator
+P129,"(11.0168, 76.9558)","(12.9716, 77.5946)","['education', 'job opportunities', 'urban amenities']",female,junior accountant
+P130,"(35.6892, 51.389)","(41.0082, 28.9784)","['business', 'regional mobility', 'safety']",female,online shop owner
+P131,"(14.5995, 120.9842)","(1.3521, 103.8198)","['service work', 'higher wages', 'family remittances']",male,kitchen helper
+P132,"(31.2304, 121.4737)","(30.5928, 114.3055)","['family care', 'lower costs', 'return migration']",female,bookkeeper
+P133,"(-15.7801, -47.9292)","(-16.6869, -49.2648)","['job search', 'family', 'lower living costs']",male,bus fare collector
+P134,"(36.8485, -2.4597)","(37.3891, -5.9845)","['education', 'job search', 'family']",female,nursing assistant
+P135,"(53.5511, 9.9937)","(52.52, 13.405)","['career advancement', 'larger job market', 'housing']",male,video editor
+P136,"(19.4326, -99.1332)","(21.1619, -86.8515)","['tourism jobs', 'higher tips', 'seasonal demand']",female,resort bartender
+P137,"(3.4516, -76.532)","(4.711, -74.0721)","['education', 'job opportunities', 'safety']",male,university student
+P138,"(59.9139, 10.7522)","(63.4305, 10.3951)","['job offer', 'quality of life', 'family']",female,midwife
+P139,"(13.7563, 100.5018)","(7.9519, 98.3381)","['tourism work', 'seasonal jobs', 'higher tips']",male,boat crew member
+P140,"(51.0447, -114.0719)","(49.2827, -123.1207)","['education', 'job opportunities', 'lifestyle']",male,electrician apprentice
+P141,"(41.3851, 2.1734)","(39.5696, 2.6502)","['hospitality job', 'seasonal work', 'housing']",female,hotel room attendant
+P142,"(-2.17, -79.9224)","(-0.1807, -78.4678)","['education', 'job search', 'services access']",female,dental assistant
+P143,"(21.3069, -157.8583)","(47.6062, -122.3321)","['job transfer', 'family', 'career growth']",male,coast guard officer
+P144,"(34.6937, 135.5023)","(35.1815, 136.9066)","['job change', 'family', 'housing']",female,dentist
+P145,"(25.6866, -100.3161)","(19.4326, -99.1332)","['career advancement', 'larger market', 'education']",male,industrial designer
+P146,"(24.7743, 46.7386)","(21.4858, 39.1925)","['family reunification', 'job change', 'religious reasons']",female,school administrator
+P147,"(5.36, -4.0083)","(14.7167, -17.4677)","['trade', 'job search', 'regional mobility']",male,used clothing seller
+P148,"(37.9838, 23.7275)","(40.6401, 22.9444)","['job transfer', 'family', 'lower costs']",male,warehouse dispatcher
+P149,"(10.8231, 106.6297)","(16.0471, 108.2062)","['tourism jobs', 'return migration', 'family']",female,spa therapist
+P150,"(38.9072, -77.0369)","(39.2904, -76.6122)","['lower housing costs', 'commute', 'family']",male,IT helpdesk technician
+P151,"(33.749, -84.388)","(28.5383, -81.3792)","['job offer', 'family', 'housing']",female,insurance adjuster
+P152,"(55.6761, 12.5683)","(56.1629, 10.2039)","['study', 'lower rent', 'quality of life']",male,mechanical engineering student
+P153,"(46.947, 7.4474)","(47.3769, 8.5417)","['job offer', 'career growth', 'commute']",female,bank customer advisor
+P154,"(33.9716, -6.8498)","(36.7529, 3.042)","['education', 'employment', 'family links']",male,appliance repair technician
+P155,"(-1.2864, 36.8172)","(-0.0917, 34.768)","['return migration', 'family care', 'lower costs']",female,primary school teacher
+P156,"(43.2965, 5.3698)","(48.5734, 7.7521)","['job transfer', 'family', 'career advancement']",male,railway technician
+P157,"(45.5019, -73.5674)","(46.8139, -71.208)","['job offer', 'quality of life', 'housing']",female,dietitian
+P158,"(4.711, -74.0721)","(10.391, -75.4794)","['family', 'lower costs', 'small business']",male,small grocery owner
+P159,"(43.2389, 76.8897)","(51.1605, 71.4704)","['government job', 'career advancement', 'housing']",female,public administrator
+P160,"(25.2048, 55.2708)","(24.4539, 54.3773)","['job transfer', 'family', 'housing']",male,procurement officer
+P161,"(30.0444, 31.2357)","(31.2001, 29.9187)","['return migration', 'family business', 'lower costs']",male,fishmonger
+P162,"(31.7683, 35.2137)","(31.9539, 35.9106)","['job opportunity', 'family', 'housing']",female,pharmacy cashier
+P163,"(13.7563, 100.5018)","(16.4419, 102.835)","['family care', 'return migration', 'lower costs']",male,rice mill technician
+P164,"(52.52, 13.405)","(50.1109, 8.6821)","['job offer', 'finance sector', 'career advancement']",female,compliance officer
+P165,"(41.8781, -87.6298)","(44.9778, -93.265)","['family', 'lower costs', 'job transfer']",male,manufacturing quality inspector
+P166,"(29.9511, -90.0715)","(30.4515, -91.1871)","['hurricane recovery', 'housing', 'family']",female,daycare worker
+P167,"(37.9838, 23.7275)","(48.8566, 2.3522)","['job search', 'higher wages', 'diaspora networks']",male,paint sprayer
+P168,"(-6.7924, 39.2083)","(-3.3869, 36.682)","['tourism jobs', 'higher wages', 'seasonal work']",female,hotel waitress
+P169,"(24.7136, 46.6753)","(26.4207, 50.0888)","['job offer', 'oil sector', 'higher wages']",male,pipefitter
+P170,"(43.6532, -79.3832)","(45.4215, -75.6972)","['public sector job', 'career growth', 'family']",female,program officer
+P171,"(51.5074, -0.1278)","(53.8008, -1.5491)","['lower housing costs', 'family', 'job relocation']",male,warehouse forklift driver
+P172,"(40.7128, -74.006)","(39.9526, -75.1652)","['lower costs', 'family', 'job change']",female,paralegal
+P173,"(23.8103, 90.4125)","(22.3569, 91.7832)","['job transfer', 'family', 'housing']",male,telecom field technician
+P174,"(7.2906, 80.6337)","(6.9271, 79.8612)","['university', 'job prospects', 'urban services']",female,business student
+P175,"(37.7749, -122.4194)","(34.0522, -118.2437)","['entertainment jobs', 'career change', 'networking']",female,production assistant
+P176,"(34.0522, -118.2437)","(37.3382, -121.8863)","['job offer', 'career advancement', 'housing']",male,semiconductor technician
+P177,"(52.3676, 4.9041)","(52.0907, 5.1214)","['housing costs', 'commute', 'family']",female,museum educator
+P178,"(35.7796, -78.6382)","(35.2271, -80.8431)","['job offer', 'family', 'housing']",male,commercial HVAC installer
+P179,"(59.9343, 30.3351)","(55.7558, 37.6173)","['career growth', 'higher wages', 'industry concentration']",female,project accountant
+P180,"(43.6532, -79.3832)","(42.9849, -81.2453)","['education', 'lower rent', 'family']",male,college student
+P181,"(12.114, -86.2362)","(9.7489, -83.7534)","['job search', 'regional stability', 'family networks']",female,hotel cleaner
+P182,"(15.7835, -90.2308)","(17.1899, -88.4976)","['seasonal agriculture', 'higher wages', 'cross-border proximity']",male,sugarcane cutter
+P183,"(9.082, 8.6753)","(9.0765, 7.3986)","['government employment', 'education', 'urban amenities']",female,administrative secretary
+P184,"(35.9078, 127.7669)","(33.4996, 126.5312)","['tourism jobs', 'job search', 'lifestyle']",male,rental car agent
+P185,"(41.0082, 28.9784)","(50.1109, 8.6821)","['asylum', 'safety', 'family reunification']",male,bakery apprentice
+P186,"(23.685, 90.3563)","(23.8103, 90.4125)","['rural-urban migration', 'garment jobs', 'remittances']",female,garment quality checker
+P187,"(28.7041, 77.1025)","(22.7196, 75.8577)","['job transfer', 'lower costs', 'family']",male,banking officer
+P188,"(35.6895, 139.6917)","(35.4437, 139.638)","['housing affordability', 'commute', 'family']",male,train conductor
+P189,"(32.7767, -96.797)","(29.7604, -95.3698)","['job offer', 'family', 'career advancement']",female,chemical lab analyst
+P190,"(-33.4489, -70.6693)","(-36.8201, -73.0444)","['family care', 'job change', 'lower costs']",male,port crane operator
+P191,"(52.52, 13.405)","(48.8566, 2.3522)","['study abroad', 'language', 'career opportunities']",female,international relations student
+P192,"(41.3851, 2.1734)","(43.263, -2.935)","['job offer', 'family', 'quality of life']",male,shipbuilding fitter
+P193,"(30.0444, 31.2357)","(24.7136, 46.6753)","['higher wages', 'work contract', 'remittances']",male,hospital orderly
+P194,"(19.4326, -99.1332)","(18.4861, -69.9312)","['family reunification', 'business', 'language familiarity']",female,beauty salon owner
+P195,"(-6.2088, 106.8456)","(3.139, 101.6869)","['service work', 'higher wages', 'migration networks']",female,restaurant server
+P196,"(11.8251, 42.5903)","(9.145, 40.4897)","['drought', 'livelihood loss', 'family safety']",male,herder
+P197,"(41.9028, 12.4964)","(45.0703, 7.6869)","['job offer', 'career advancement', 'housing']",female,account manager
+P198,"(49.2827, -123.1207)","(51.0486, -114.0708)","['housing affordability', 'family', 'job relocation']",male,fire safety inspector
+P199,"(6.2442, -75.5812)","(8.9824, -79.5199)","['job opportunity', 'regional mobility', 'shipping industry']",male,dockworker
+P200,"(37.5665, 126.978)","(35.9078, 127.7669)","['return migration', 'care for parents', 'lower living costs']",female,school counselor

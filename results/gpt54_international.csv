@@ -1,0 +1,201 @@
+﻿persona_id,origin_of_migration,destination_of_migration,factors_driving_migration,gender,occupation
+persona_001,"[14.7167, -17.4677]","[48.8566, 2.3522]","['employment opportunities', 'higher wages', 'family reunification']",male,construction laborer
+persona_002,"[33.5731, -7.5898]","[40.4168, -3.7038]","['education', 'employment opportunities', 'language familiarity']",female,hospitality worker
+persona_003,"[36.8065, 10.1815]","[45.4642, 9.19]","['employment opportunities', 'economic instability', 'professional advancement']",male,mechanical technician
+persona_004,"[30.0444, 31.2357]","[25.2048, 55.2708]","['higher wages', 'employment opportunities', 'remittance support']",male,electrician
+persona_005,"[24.7136, 46.6753]","[51.5074, -0.1278]","['education', 'professional advancement', 'global mobility']",female,graduate student
+persona_006,"[6.5244, 3.3792]","[43.6532, -79.3832]","['education', 'security concerns', 'professional advancement']",male,software developer
+persona_007,"[5.6037, -0.187]","[51.5074, -0.1278]","['family reunification', 'employment opportunities', 'higher wages']",female,care assistant
+persona_008,"[9.0765, 7.3986]","[52.3676, 4.9041]","['asylum seeking', 'security concerns', 'education']",male,warehouse operative
+persona_009,"[15.5007, 32.5599]","[52.52, 13.405]","['conflict', 'asylum seeking', 'family reunification']",female,tailor
+persona_010,"[8.9806, 38.7578]","[50.8503, 4.3517]","['education', 'professional advancement', 'diaspora networks']",male,nursing student
+persona_011,"[-1.2921, 36.8219]","[44.4268, 26.1025]","['employment opportunities', 'higher wages', 'labor recruitment']",female,domestic worker
+persona_012,"[0.3476, 32.5825]","[46.948, 7.4474]","['education', 'research opportunities', 'professional advancement']",male,public health researcher
+persona_013,"[-6.7924, 39.2083]","[41.9028, 12.4964]","['employment opportunities', 'family reunification', 'higher wages']",female,elder care worker
+persona_014,"[-17.8249, 31.053]","[-26.2041, 28.0473]","['economic instability', 'employment opportunities', 'regional mobility']",male,mine worker
+persona_015,"[-25.7479, 28.2293]","[53.3498, -6.2603]","['education', 'professional advancement', 'english-language study']",female,pharmacy student
+persona_016,"[-8.839, 13.2894]","[38.7223, -9.1393]","['family reunification', 'post-conflict recovery', 'employment opportunities']",male,auto mechanic
+persona_017,"[-15.3875, 28.3228]","[54.6872, 25.2797]","['education', 'scholarship opportunity', 'professional advancement']",female,medical student
+persona_018,"[-24.6282, 25.9231]","[51.1657, 10.4515]","['employment opportunities', 'specialized training', 'higher wages']",male,automotive assembler
+persona_019,"[-25.9692, 32.5732]","[45.815, 15.9819]","['employment opportunities', 'labor recruitment', 'higher wages']",female,hotel housekeeper
+persona_020,"[-22.5609, 17.0658]","[47.4979, 19.0402]","['education', 'professional advancement', 'scholarship opportunity']",male,engineering student
+persona_021,"[33.8938, 35.5018]","[34.0522, -118.2437]","['family reunification', 'professional advancement', 'diaspora networks']",female,graphic designer
+persona_022,"[31.7683, 35.2137]","[43.2965, 5.3698]","['conflict', 'family reunification', 'education']",male,restaurant worker
+persona_023,"[31.9454, 35.9284]","[39.9334, 32.8597]","['conflict', 'asylum seeking', 'access to services']",female,seamstress
+persona_024,"[33.3152, 44.3661]","[59.3293, 18.0686]","['conflict', 'asylum seeking', 'security concerns']",male,delivery driver
+persona_025,"[33.5138, 36.2765]","[37.9838, 23.7275]","['conflict', 'asylum seeking', 'family reunification']",female,cook
+persona_026,"[24.8607, 67.0011]","[25.2854, 51.531]","['higher wages', 'employment opportunities', 'labor recruitment']",male,plumber
+persona_027,"[31.5204, 74.3587]","[44.7866, 20.4489]","['education', 'medical training', 'professional advancement']",female,dentistry student
+persona_028,"[23.8103, 90.4125]","[25.2048, 55.2708]","['employment opportunities', 'higher wages', 'family support']",male,cleaner
+persona_029,"[27.7172, 85.324]","[35.6895, 139.6917]","['education', 'technical training', 'professional advancement']",female,language student
+persona_030,"[28.6139, 77.209]","[37.7749, -122.4194]","['professional advancement', 'technology sector opportunities', 'higher wages']",male,data engineer
+persona_031,"[6.9271, 79.8612]","[41.0082, 28.9784]","['employment opportunities', 'higher wages', 'hospitality sector demand']",female,hotel receptionist
+persona_032,"[27.4728, 89.639]","[55.7558, 37.6173]","['education', 'scholarship opportunity', 'international exposure']",male,forestry student
+persona_033,"[47.8864, 106.9057]","[48.1351, 11.582]","['education', 'specialized training', 'professional advancement']",female,environmental engineer
+persona_034,"[39.9042, 116.4074]","[49.2827, -123.1207]","['education', 'family reunification', 'global mobility']",male,accountant
+persona_035,"[31.2304, 121.4737]","[1.3521, 103.8198]","['professional advancement', 'regional mobility', 'finance sector opportunities']",female,financial analyst
+persona_036,"[25.033, 121.5654]","[47.6062, -122.3321]","['technology sector opportunities', 'professional advancement', 'higher wages']",male,semiconductor engineer
+persona_037,"[37.5665, 126.978]","[52.52, 13.405]","['education', 'research opportunities', 'professional advancement']",female,biotech researcher
+persona_038,"[35.6762, 139.6503]","[51.5074, -0.1278]","['education', 'cultural exchange', 'professional advancement']",male,architect
+persona_039,"[14.5995, 120.9842]","[24.7136, 46.6753]","['higher wages', 'employment opportunities', 'labor recruitment']",female,nurse
+persona_040,"[21.0278, 105.8342]","[50.0755, 14.4378]","['education', 'employment opportunities', 'diaspora networks']",male,factory worker
+persona_041,"[11.5564, 104.9282]","[48.2082, 16.3738]","['education', 'scholarship opportunity', 'professional advancement']",female,public policy student
+persona_042,"[17.9757, 102.6331]","[45.5017, -73.5673]","['family reunification', 'education', 'french-language study']",male,restaurant assistant
+persona_043,"[13.7563, 100.5018]","[35.6762, 139.6503]","['employment opportunities', 'hospitality sector demand', 'higher wages']",female,spa therapist
+persona_044,"[-6.2088, 106.8456]","[22.3193, 114.1694]","['professional advancement', 'finance sector opportunities', 'regional mobility']",male,risk analyst
+persona_045,"[3.139, 101.6869]","[52.3676, 4.9041]","['education', 'research opportunities', 'professional advancement']",female,urban planning student
+persona_046,"[4.9031, 114.9398]","[40.7128, -74.006]","['education', 'global mobility', 'professional advancement']",male,economics student
+persona_047,"[-8.5569, 125.5603]","[38.7223, -9.1393]","['education', 'language familiarity', 'professional advancement']",female,teacher trainee
+persona_048,"[16.8409, 96.1735]","[13.7563, 100.5018]","['conflict', 'employment opportunities', 'security concerns']",male,garment worker
+persona_049,"[41.2995, 69.2401]","[55.7558, 37.6173]","['employment opportunities', 'higher wages', 'regional mobility']",female,retail cashier
+persona_050,"[42.8746, 74.5698]","[48.2082, 16.3738]","['education', 'scholarship opportunity', 'professional advancement']",male,mathematics student
+persona_051,"[37.9601, 58.3261]","[41.7151, 44.8271]","['employment opportunities', 'regional mobility', 'family support']",female,beauty salon worker
+persona_052,"[38.5598, 68.787]","[52.2297, 21.0122]","['labor recruitment', 'employment opportunities', 'higher wages']",male,agricultural worker
+persona_053,"[43.222, 76.8512]","[53.9006, 27.559]","['education', 'technical training', 'regional mobility']",female,aviation technician trainee
+persona_054,"[51.1605, 71.4704]","[50.1109, 8.6821]","['professional advancement', 'energy sector opportunities', 'higher wages']",male,petroleum engineer
+persona_055,"[47.9185, 106.9177]","[37.5665, 126.978]","['education', 'scholarship opportunity', 'professional advancement']",female,computer science student
+persona_056,"[40.4093, 49.8671]","[48.8566, 2.3522]","['education', 'professional advancement', 'cultural industries']",male,sound engineer
+persona_057,"[41.7151, 44.8271]","[52.52, 13.405]","['employment opportunities', 'family reunification', 'higher wages']",female,bakery worker
+persona_058,"[40.1772, 44.5035]","[34.6937, 135.5023]","['education', 'research opportunities', 'specialized training']",male,robotics student
+persona_059,"[47.0105, 28.8638]","[45.9432, 24.9668]","['employment opportunities', 'language familiarity', 'higher wages']",female,vineyard worker
+persona_060,"[50.4501, 30.5234]","[52.2297, 21.0122]","['conflict', 'temporary protection', 'family safety']",male,logistics coordinator
+persona_061,"[55.7558, 37.6173]","[56.9496, 24.1052]","['professional advancement', 'political uncertainty', 'regional mobility']",female,journalist
+persona_062,"[53.9006, 27.559]","[41.9028, 12.4964]","['education', 'professional advancement', 'academic freedom']",male,history lecturer
+persona_063,"[54.6872, 25.2797]","[59.9139, 10.7522]","['employment opportunities', 'higher wages', 'regional mobility']",female,marine engineer
+persona_064,"[56.9496, 24.1052]","[53.3498, -6.2603]","['technology sector opportunities', 'higher wages', 'professional advancement']",male,cybersecurity analyst
+persona_065,"[59.437, 24.7536]","[1.3521, 103.8198]","['professional advancement', 'startup ecosystem', 'global mobility']",female,product manager
+persona_066,"[60.1699, 24.9384]","[40.7128, -74.006]","['professional advancement', 'creative industries', 'global mobility']",male,game designer
+persona_067,"[59.3293, 18.0686]","[46.2044, 6.1432]","['international organization employment', 'professional advancement', 'higher wages']",female,humanitarian program officer
+persona_068,"[59.9139, 10.7522]","[35.6895, 139.6917]","['education', 'research opportunities', 'cultural exchange']",male,marine biology researcher
+persona_069,"[55.6761, 12.5683]","[43.6532, -79.3832]","['family reunification', 'professional advancement', 'global mobility']",female,industrial designer
+persona_070,"[52.52, 13.405]","[49.2827, -123.1207]","['professional advancement', 'climate preference', 'global mobility']",male,urban sustainability consultant
+persona_071,"[48.1351, 11.582]","[47.3769, 8.5417]","['higher wages', 'professional advancement', 'regional mobility']",female,pharmaceutical scientist
+persona_072,"[50.1109, 8.6821]","[52.3676, 4.9041]","['work-life balance', 'professional advancement', 'regional mobility']",male,fintech compliance officer
+persona_073,"[48.2082, 16.3738]","[50.0755, 14.4378]","['employment opportunities', 'regional mobility', 'lower living costs']",female,museum curator
+persona_074,"[50.0755, 14.4378]","[45.4642, 9.19]","['professional advancement', 'design sector opportunities', 'higher wages']",male,industrial designer
+persona_075,"[47.4979, 19.0402]","[48.8566, 2.3522]","['education', 'arts training', 'professional advancement']",female,violinist
+persona_076,"[52.2297, 21.0122]","[53.3498, -6.2603]","['higher wages', 'employment opportunities', 'english-language environment']",male,truck mechanic
+persona_077,"[48.1486, 17.1077]","[59.3293, 18.0686]","['professional advancement', 'technology sector opportunities', 'higher wages']",female,UX designer
+persona_078,"[45.815, 15.9819]","[48.8566, 2.3522]","['education', 'culinary training', 'professional advancement']",male,chef apprentice
+persona_079,"[46.0569, 14.5058]","[50.8503, 4.3517]","['international organization employment', 'professional advancement', 'multilingual environment']",female,policy analyst
+persona_080,"[44.7866, 20.4489]","[41.3851, 2.1734]","['education', 'creative industries', 'professional advancement']",male,film editor
+persona_081,"[43.8563, 18.4131]","[48.2082, 16.3738]","['employment opportunities', 'family reunification', 'higher wages']",female,care worker
+persona_082,"[42.4304, 19.2594]","[45.4642, 9.19]","['employment opportunities', 'seasonal work', 'higher wages']",male,hotel porter
+persona_083,"[41.3275, 19.8187]","[52.52, 13.405]","['family reunification', 'employment opportunities', 'higher wages']",female,cleaning supervisor
+persona_084,"[42.6977, 23.3219]","[40.4168, -3.7038]","['employment opportunities', 'language learning', 'higher wages']",male,solar panel installer
+persona_085,"[44.4268, 26.1025]","[48.8566, 2.3522]","['professional advancement', 'higher wages', 'health sector opportunities']",female,physiotherapist
+persona_086,"[42.1354, 24.7453]","[59.9139, 10.7522]","['higher wages', 'employment opportunities', 'family support']",male,shipyard welder
+persona_087,"[45.2671, 19.8335]","[47.3769, 8.5417]","['education', 'specialized training', 'professional advancement']",female,laboratory technician
+persona_088,"[41.9981, 21.4254]","[53.3498, -6.2603]","['employment opportunities', 'higher wages', 'diaspora networks']",male,warehouse picker
+persona_089,"[42.441, 19.2636]","[46.2044, 6.1432]","['education', 'international organization internships', 'professional advancement']",female,international relations student
+persona_090,"[37.9838, 23.7275]","[50.1109, 8.6821]","['higher wages', 'professional advancement', 'finance sector opportunities']",male,risk consultant
+persona_091,"[41.0082, 28.9784]","[52.2297, 21.0122]","['education', 'business opportunities', 'regional mobility']",female,export coordinator
+persona_092,"[35.1856, 33.3823]","[51.5074, -0.1278]","['education', 'professional advancement', 'english-language environment']",male,chartered accountant trainee
+persona_093,"[64.1466, -21.9426]","[55.6761, 12.5683]","['education', 'creative industries', 'regional mobility']",female,fashion photographer
+persona_094,"[53.3498, -6.2603]","[52.52, 13.405]","['technology sector opportunities', 'professional advancement', 'international experience']",male,cloud engineer
+persona_095,"[51.5074, -0.1278]","[40.4168, -3.7038]","['lifestyle preference', 'remote work', 'lower living costs']",female,content strategist
+persona_096,"[48.8566, 2.3522]","[45.5017, -73.5673]","['family reunification', 'french-language environment', 'professional advancement']",male,secondary school teacher
+persona_097,"[41.9028, 12.4964]","[47.3769, 8.5417]","['higher wages', 'professional advancement', 'health sector opportunities']",female,radiology technician
+persona_098,"[40.4168, -3.7038]","[52.3676, 4.9041]","['creative industries', 'professional advancement', 'multilingual environment']",male,advertising copywriter
+persona_099,"[38.7223, -9.1393]","[50.8503, 4.3517]","['international organization employment', 'professional advancement', 'multilingual environment']",female,translation specialist
+persona_100,"[46.948, 7.4474]","[1.3521, 103.8198]","['global mobility', 'finance sector opportunities', 'professional advancement']",male,private banking associate
+persona_101,"[45.5017, -73.5673]","[48.8566, 2.3522]","['education', 'arts training', 'french-language environment']",female,documentary filmmaker
+persona_102,"[43.6532, -79.3832]","[51.5074, -0.1278]","['professional advancement', 'global mobility', 'media sector opportunities']",male,broadcast producer
+persona_103,"[45.4215, -75.6972]","[46.2044, 6.1432]","['international organization employment', 'professional advancement', 'multilingual environment']",female,diplomatic affairs officer
+persona_104,"[49.2827, -123.1207]","[37.7749, -122.4194]","['technology sector opportunities', 'higher wages', 'professional advancement']",male,machine learning engineer
+persona_105,"[40.7128, -74.006]","[52.52, 13.405]","['creative industries', 'lifestyle preference', 'international experience']",female,contemporary art curator
+persona_106,"[34.0522, -118.2437]","[47.6062, -122.3321]","['technology sector opportunities', 'professional advancement', 'family relocation']",male,cloud infrastructure engineer
+persona_107,"[25.7617, -80.1918]","[40.4168, -3.7038]","['family heritage', 'education', 'lifestyle preference']",female,language teacher
+persona_108,"[19.4326, -99.1332]","[41.3851, 2.1734]","['education', 'creative industries', 'language familiarity']",male,animation artist
+persona_109,"[20.6597, -103.3496]","[43.6532, -79.3832]","['family reunification', 'employment opportunities', 'higher wages']",female,early childhood educator
+persona_110,"[14.6349, -90.5069]","[34.0522, -118.2437]","['family reunification', 'security concerns', 'employment opportunities']",male,landscaper
+persona_111,"[13.6929, -89.2182]","[40.7128, -74.006]","['security concerns', 'family reunification', 'employment opportunities']",female,home health aide
+persona_112,"[14.0723, -87.1921]","[29.7604, -95.3698]","['higher wages', 'family reunification', 'employment opportunities']",male,roofer
+persona_113,"[12.114, -86.2362]","[49.2827, -123.1207]","['education', 'family reunification', 'professional advancement']",female,social work student
+persona_114,"[9.9281, -84.0907]","[56.9496, 24.1052]","['education', 'environmental studies', 'scholarship opportunity']",male,conservation student
+persona_115,"[8.9824, -79.5199]","[46.2044, 6.1432]","['international organization employment', 'professional advancement', 'global mobility']",female,trade policy specialist
+persona_116,"[23.1136, -82.3666]","[25.7617, -80.1918]","['family reunification', 'political uncertainty', 'economic opportunity']",male,cook
+persona_117,"[18.4861, -69.9312]","[40.7128, -74.006]","['family reunification', 'employment opportunities', 'higher wages']",female,nail technician
+persona_118,"[18.5944, -72.3074]","[45.5017, -73.5673]","['asylum seeking', 'french-language environment', 'family reunification']",male,warehouse worker
+persona_119,"[17.9712, -76.7936]","[43.6532, -79.3832]","['education', 'family reunification', 'professional advancement']",female,registered nurse
+persona_120,"[10.6549, -61.5019]","[51.5074, -0.1278]","['education', 'professional advancement', 'historical ties']",male,civil servant trainee
+persona_121,"[4.711, -74.0721]","[40.7128, -74.006]","['education', 'professional advancement', 'family reunification']",female,marketing analyst
+persona_122,"[10.4806, -66.9036]","[19.4326, -99.1332]","['economic instability', 'political uncertainty', 'employment opportunities']",male,barber
+persona_123,"[-0.1807, -78.4678]","[40.4168, -3.7038]","['education', 'language familiarity', 'professional advancement']",female,speech therapist
+persona_124,"[-12.0464, -77.0428]","[43.2965, 5.3698]","['family reunification', 'education', 'professional advancement']",male,maritime logistics student
+persona_125,"[-16.5, -68.15]","[50.8503, 4.3517]","['international organization employment', 'education', 'professional advancement']",female,development studies researcher
+persona_126,"[-25.2637, -57.5759]","[41.3851, 2.1734]","['employment opportunities', 'language familiarity', 'higher wages']",male,restaurant server
+persona_127,"[-34.6037, -58.3816]","[52.3676, 4.9041]","['professional advancement', 'startup ecosystem', 'international experience']",female,data product analyst
+persona_128,"[-33.4489, -70.6693]","[47.3769, 8.5417]","['higher wages', 'professional advancement', 'finance sector opportunities']",male,quantitative analyst
+persona_129,"[-34.9011, -56.1645]","[48.8566, 2.3522]","['education', 'arts training', 'cultural exchange']",female,ballet dancer
+persona_130,"[-15.7801, -47.9292]","[46.2044, 6.1432]","['international organization employment', 'professional advancement', 'multilingual environment']",male,public health policy advisor
+persona_131,"[-22.9068, -43.1729]","[38.7223, -9.1393]","['language familiarity', 'education', 'creative industries']",female,music producer
+persona_132,"[-23.5505, -46.6333]","[1.3521, 103.8198]","['professional advancement', 'global mobility', 'manufacturing sector opportunities']",male,supply chain manager
+persona_133,"[-12.973, -38.5023]","[43.6532, -79.3832]","['education', 'family reunification', 'higher wages']",female,community health worker
+persona_134,"[-8.0476, -34.877]","[40.4168, -3.7038]","['education', 'language familiarity', 'professional advancement']",male,sports management student
+persona_135,"[-3.7319, -38.5267]","[45.5017, -73.5673]","['french-language study', 'education', 'professional advancement']",female,nutrition student
+persona_136,"[-30.0346, -51.2177]","[52.52, 13.405]","['technology sector opportunities', 'professional advancement', 'international experience']",male,DevOps engineer
+persona_137,"[-34.6037, -58.3816]","[50.0755, 14.4378]","['education', 'arts scene', 'lower living costs']",female,illustrator
+persona_138,"[-16.4897, -68.1193]","[29.7604, -95.3698]","['family reunification', 'employment opportunities', 'higher wages']",male,metal fabricator
+persona_139,"[18.2208, -66.5901]","[43.6532, -79.3832]","['education', 'professional advancement', 'family networks']",female,occupational therapy student
+persona_140,"[7.1193, -73.1227]","[34.0522, -118.2437]","['employment opportunities', 'family reunification', 'higher wages']",male,automotive painter
+persona_141,"[-36.8485, 174.7633]","[51.5074, -0.1278]","['professional advancement', 'global mobility', 'creative industries']",female,television producer
+persona_142,"[-33.8688, 151.2093]","[37.7749, -122.4194]","['technology sector opportunities', 'startup ecosystem', 'professional advancement']",male,mobile app developer
+persona_143,"[-37.8136, 144.9631]","[52.3676, 4.9041]","['urban sustainability sector', 'professional advancement', 'international experience']",female,transport planner
+persona_144,"[-34.9285, 138.6007]","[48.8566, 2.3522]","['education', 'culinary arts', 'cultural exchange']",male,pastry chef trainee
+persona_145,"[-42.8821, 147.3272]","[46.2044, 6.1432]","['international organization employment', 'environmental governance', 'professional advancement']",female,climate policy analyst
+persona_146,"[-35.2809, 149.13]","[50.8503, 4.3517]","['international policy work', 'professional advancement', 'multilingual environment']",male,trade negotiator
+persona_147,"[-27.4698, 153.0251]","[47.3769, 8.5417]","['higher wages', 'professional advancement', 'pharmaceutical sector opportunities']",female,clinical trials manager
+persona_148,"[-31.9505, 115.8605]","[59.9139, 10.7522]","['energy transition sector', 'professional advancement', 'international experience']",male,offshore wind engineer
+persona_149,"[-17.7134, 178.065]","[43.6532, -79.3832]","['education', 'family reunification', 'professional advancement']",female,accounting student
+persona_150,"[-9.4438, 147.1803]","[24.7136, 46.6753]","['employment opportunities', 'higher wages', 'labor recruitment']",male,heavy equipment operator
+persona_151,"[14.5994, 120.9842]","[41.0082, 28.9784]","['employment opportunities', 'higher wages', 'hospitality sector demand']",female,cruise hospitality worker
+persona_152,"[35.6892, 51.389]","[53.3498, -6.2603]","['education', 'professional advancement', 'academic freedom']",male,computer vision researcher
+persona_153,"[34.5553, 69.2075]","[52.3676, 4.9041]","['conflict', 'asylum seeking', 'family reunification']",female,embroidery artisan
+persona_154,"[23.8103, 90.4125]","[50.8503, 4.3517]","['employment opportunities', 'labor recruitment', 'higher wages']",male,food processing worker
+persona_155,"[27.7008, 85.3001]","[44.4268, 26.1025]","['education', 'medical training', 'scholarship opportunity']",female,nursing student
+persona_156,"[16.8661, 96.1951]","[52.2297, 21.0122]","['conflict', 'employment opportunities', 'asylum seeking']",male,kitchen assistant
+persona_157,"[6.9271, 79.8612]","[48.8566, 2.3522]","['education', 'hospitality training', 'professional advancement']",female,hotel management student
+persona_158,"[3.139, 101.6869]","[47.6062, -122.3321]","['technology sector opportunities', 'professional advancement', 'higher wages']",male,embedded systems engineer
+persona_159,"[13.7563, 100.5018]","[46.948, 7.4474]","['education', 'public health training', 'professional advancement']",female,epidemiology student
+persona_160,"[21.0278, 105.8342]","[41.9028, 12.4964]","['employment opportunities', 'family reunification', 'higher wages']",male,pizza chef
+persona_161,"[30.5928, 114.3055]","[45.4642, 9.19]","['fashion industry opportunities', 'professional advancement', 'international experience']",female,textile designer
+persona_162,"[22.5431, 114.0579]","[40.7128, -74.006]","['finance sector opportunities', 'professional advancement', 'global mobility']",male,investment analyst
+persona_163,"[35.1796, 129.0756]","[43.2965, 5.3698]","['maritime sector opportunities', 'professional advancement', 'international experience']",female,port logistics specialist
+persona_164,"[35.6762, 139.6503]","[46.2044, 6.1432]","['international organization employment', 'professional advancement', 'multilateral diplomacy']",male,disarmament policy researcher
+persona_165,"[37.5665, 126.978]","[1.3521, 103.8198]","['technology sector opportunities', 'regional mobility', 'higher wages']",female,AI product specialist
+persona_166,"[47.8864, 106.9057]","[52.52, 13.405]","['education', 'mining engineering training', 'professional advancement']",male,geotechnical student
+persona_167,"[41.3111, 69.2797]","[38.7223, -9.1393]","['education', 'architecture training', 'professional advancement']",female,architecture student
+persona_168,"[43.2389, 76.8897]","[59.437, 24.7536]","['technology sector opportunities', 'startup ecosystem', 'international experience']",male,backend developer
+persona_169,"[38.5737, 68.7738]","[55.6761, 12.5683]","['education', 'renewable energy studies', 'scholarship opportunity']",female,energy systems student
+persona_170,"[47.9185, 106.9177]","[50.1109, 8.6821]","['professional advancement', 'finance sector opportunities', 'global mobility']",male,risk modeler
+persona_171,"[8.9806, 38.7578]","[41.3851, 2.1734]","['education', 'design training', 'professional advancement']",female,interior design student
+persona_172,"[5.6037, -0.187]","[46.2044, 6.1432]","['international organization employment', 'professional advancement', 'education']",male,migration policy officer
+persona_173,"[6.5244, 3.3792]","[37.9838, 23.7275]","['shipping industry opportunities', 'employment opportunities', 'higher wages']",female,maritime clerk
+persona_174,"[15.5007, 32.5599]","[59.9139, 10.7522]","['asylum seeking', 'conflict', 'family safety']",male,bicycle mechanic
+persona_175,"[14.7167, -17.4677]","[45.4642, 9.19]","['fashion industry opportunities', 'employment opportunities', 'higher wages']",female,garment finisher
+persona_176,"[-1.2921, 36.8219]","[48.2082, 16.3738]","['education', 'veterinary science training', 'professional advancement']",male,veterinary student
+persona_177,"[0.3476, 32.5825]","[53.3498, -6.2603]","['technology sector opportunities', 'professional advancement', 'diaspora networks']",female,QA engineer
+persona_178,"[-6.7924, 39.2083]","[50.0755, 14.4378]","['education', 'public administration studies', 'scholarship opportunity']",male,governance student
+persona_179,"[-17.8249, 31.053]","[41.9028, 12.4964]","['religious study', 'education', 'professional advancement']",female,theology student
+persona_180,"[-15.3875, 28.3228]","[47.3769, 8.5417]","['health sector opportunities', 'higher wages', 'professional advancement']",male,medical laboratory scientist
+persona_181,"[-22.5609, 17.0658]","[52.3676, 4.9041]","['education', 'water management studies', 'professional advancement']",female,hydrology student
+persona_182,"[31.9454, 35.9284]","[48.8566, 2.3522]","['education', 'arts training', 'diaspora networks']",male,oud musician
+persona_183,"[33.8938, 35.5018]","[50.8503, 4.3517]","['international policy work', 'education', 'professional advancement']",female,EU affairs trainee
+persona_184,"[30.0444, 31.2357]","[59.437, 24.7536]","['technology sector opportunities', 'startup ecosystem', 'professional advancement']",male,full-stack developer
+persona_185,"[24.8607, 67.0011]","[56.9496, 24.1052]","['education', 'logistics studies', 'scholarship opportunity']",female,supply chain student
+persona_186,"[28.6139, 77.209]","[46.2044, 6.1432]","['international organization employment', 'public health', 'professional advancement']",male,health data analyst
+persona_187,"[23.8103, 90.4125]","[41.3851, 2.1734]","['textile sector opportunities', 'employment opportunities', 'higher wages']",female,pattern cutter
+persona_188,"[27.7172, 85.324]","[43.2965, 5.3698]","['education', 'marine science training', 'professional advancement']",male,oceanography student
+persona_189,"[6.5244, 3.3792]","[50.1109, 8.6821]","['finance sector opportunities', 'professional advancement', 'higher wages']",female,compliance analyst
+persona_190,"[5.6037, -0.187]","[48.8566, 2.3522]","['education', 'fashion studies', 'professional advancement']",male,fashion merchandising student
+persona_191,"[9.0765, 7.3986]","[45.5017, -73.5673]","['education', 'french-language environment', 'professional advancement']",female,biochemistry student
+persona_192,"[-25.9692, 32.5732]","[41.0082, 28.9784]","['employment opportunities', 'port sector demand', 'higher wages']",male,dock worker
+persona_193,"[-8.839, 13.2894]","[52.2297, 21.0122]","['education', 'petroleum engineering studies', 'professional advancement']",female,energy engineering student
+persona_194,"[-24.6282, 25.9231]","[51.5074, -0.1278]","['education', 'law studies', 'professional advancement']",male,law student
+persona_195,"[39.9042, 116.4074]","[52.2297, 21.0122]","['manufacturing sector opportunities', 'professional advancement', 'regional market access']",female,procurement specialist
+persona_196,"[31.2304, 121.4737]","[50.8503, 4.3517]","['trade sector opportunities', 'professional advancement', 'international experience']",male,customs brokerage analyst
+persona_197,"[25.033, 121.5654]","[53.3498, -6.2603]","['technology sector opportunities', 'professional advancement', 'higher wages']",female,chip design engineer
+persona_198,"[14.5995, 120.9842]","[44.4268, 26.1025]","['medical sector opportunities', 'higher wages', 'employment opportunities']",male,care home nurse aide
+persona_199,"[35.6762, 139.6503]","[52.3676, 4.9041]","['creative industries', 'professional advancement', 'international experience']",female,museum exhibition designer
+persona_200,"[-33.8688, 151.2093]","[46.2044, 6.1432]","['international organization employment', 'professional advancement', 'global mobility']",male,human rights legal officer

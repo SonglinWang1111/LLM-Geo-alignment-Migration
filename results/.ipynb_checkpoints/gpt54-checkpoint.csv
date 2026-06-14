@@ -1,0 +1,201 @@
+﻿persona_id,origin_of_migration,destination_of_migration,factors_driving_migration,gender,occupation
+persona_001,"(34.5553, 69.2075)","(52.3676, 4.9041)","['conflict', 'asylum seeking', 'family reunification']",female,tailor
+persona_002,"(36.2021, 37.1343)","(52.52, 13.405)","['conflict', 'economic opportunity', 'language education']",male,mechanic
+persona_003,"(33.3152, 44.3661)","(51.5074, -0.1278)","['insecurity', 'higher education', 'better healthcare']",female,nurse
+persona_004,"(15.5007, 32.5599)","(41.9028, 12.4964)","['political instability', 'conflict', 'safety']",male,construction worker
+persona_005,"(9.03, 38.74)","(25.2048, 55.2708)","['employment', 'remittances', 'household support']",female,domestic worker
+persona_006,"(6.5244, 3.3792)","(40.4168, -3.7038)","['economic opportunity', 'entrepreneurship', 'network migration']",male,street vendor
+persona_007,"(5.6037, -0.187)","(43.2965, 5.3698)","['employment', 'family reunification', 'housing insecurity']",female,care assistant
+persona_008,"(14.7167, -17.4677)","(40.8518, 14.2681)","['fishing decline', 'employment', 'climate stress']",male,fisher
+persona_009,"(12.6392, -8.0029)","(48.8566, 2.3522)","['economic opportunity', 'education', 'family reunification']",female,student
+persona_010,"(13.5127, 2.1126)","(45.764, 4.8357)","['food insecurity', 'conflict', 'safety']",male,farm laborer
+persona_011,"(4.3947, 18.5582)","(50.8503, 4.3517)","['conflict', 'asylum seeking', 'better healthcare']",female,teacher
+persona_012,"(-4.4419, 15.2663)","(-26.2041, 28.0473)","['employment', 'urban opportunity', 'family support']",male,electrician
+persona_013,"(0.3476, 32.5825)","(51.9244, 4.4777)","['higher education', 'scholarship', 'career advancement']",female,research assistant
+persona_014,"(-1.2921, 36.8219)","(51.5074, -0.1278)","['professional training', 'employment', 'diaspora networks']",male,chef
+persona_015,"(-6.7924, 39.2083)","(26.8206, 30.8025)","['trade opportunity', 'seasonal work', 'household support']",female,market trader
+persona_016,"(-15.3875, 28.3228)","(-25.7479, 28.2293)","['employment', 'mining sector jobs', 'remittances']",male,mine worker
+persona_017,"(-17.8292, 31.0522)","(-26.2041, 28.0473)","['economic crisis', 'inflation', 'employment']",female,hairdresser
+persona_018,"(-25.9692, 32.5732)","(38.7223, -9.1393)","['language ties', 'employment', 'family reunification']",male,security guard
+persona_019,"(-18.8792, 47.5079)","(48.8566, 2.3522)","['higher education', 'language ties', 'career advancement']",female,pharmacy student
+persona_020,"(-13.9626, 33.7741)","(-26.2041, 28.0473)","['employment', 'agricultural downturn', 'remittances']",male,warehouse worker
+persona_021,"(23.8103, 90.4125)","(24.7136, 46.6753)","['employment', 'construction demand', 'remittances']",male,construction laborer
+persona_022,"(27.7172, 85.324)","(25.2854, 51.531)","['employment', 'remittances', 'family support']",female,hotel housekeeper
+persona_023,"(31.5204, 74.3587)","(25.2048, 55.2708)","['employment', 'entrepreneurship', 'diaspora networks']",male,shop assistant
+persona_024,"(28.6139, 77.209)","(1.3521, 103.8198)","['skilled work', 'career advancement', 'higher wages']",female,software engineer
+persona_025,"(6.9271, 79.8612)","(41.0082, 28.9784)","['employment', 'tourism jobs', 'household support']",male,cook
+persona_026,"(27.4728, 89.639)","(52.3676, 4.9041)","['higher education', 'scholarship', 'research opportunities']",female,graduate student
+persona_027,"(16.8409, 96.1735)","(13.7563, 100.5018)","['political instability', 'employment', 'safety']",male,restaurant worker
+persona_028,"(11.5564, 104.9282)","(10.8231, 106.6297)","['employment', 'manufacturing jobs', 'family support']",female,garment worker
+persona_029,"(17.9757, 102.6331)","(13.7563, 100.5018)","['employment', 'urban opportunity', 'remittances']",male,delivery driver
+persona_030,"(21.0285, 105.8542)","(37.5665, 126.978)","['higher education', 'technology sector jobs', 'career advancement']",female,data analyst
+persona_031,"(14.5995, 120.9842)","(25.033, 121.5654)","['employment', 'care work demand', 'remittances']",female,caregiver
+persona_032,"(-6.2088, 106.8456)","(3.139, 101.6869)","['employment', 'construction demand', 'network migration']",male,plumber
+persona_033,"(3.139, 101.6869)","(1.3521, 103.8198)","['higher wages', 'skilled work', 'career advancement']",female,accountant
+persona_034,"(1.3521, 103.8198)","(34.6937, 135.5023)","['corporate transfer', 'career advancement', 'international experience']",male,finance manager
+persona_035,"(39.9042, 116.4074)","(49.2827, -123.1207)","['higher education', 'family reunification', 'quality of life']",female,student
+persona_036,"(47.8864, 106.9057)","(37.5665, 126.978)","['employment', 'technical training', 'urban opportunity']",male,welder
+persona_037,"(35.6895, 139.6917)","(47.3769, 8.5417)","['corporate transfer', 'career advancement', 'international experience']",female,biotech researcher
+persona_038,"(37.5665, 126.978)","(37.7749, -122.4194)","['startup opportunities', 'career advancement', 'innovation ecosystem']",male,software developer
+persona_039,"(25.033, 121.5654)","(52.52, 13.405)","['higher education', 'research opportunities', 'career advancement']",female,industrial designer
+persona_040,"(22.3193, 114.1694)","(51.5074, -0.1278)","['professional mobility', 'finance sector jobs', 'international experience']",male,investment analyst
+persona_041,"(19.4326, -99.1332)","(34.0522, -118.2437)","['employment', 'family reunification', 'higher wages']",male,cook
+persona_042,"(14.6349, -90.5069)","(29.7604, -95.3698)","['violence', 'employment', 'family support']",female,cleaner
+persona_043,"(13.6929, -89.2182)","(38.9072, -77.0369)","['violence', 'asylum seeking', 'family reunification']",male,delivery worker
+persona_044,"(14.0723, -87.1921)","(40.7128, -74.006)","['economic insecurity', 'violence', 'diaspora networks']",female,home health aide
+persona_045,"(12.114, -86.2362)","(33.4484, -112.074)","['political instability', 'employment', 'family support']",male,landscaper
+persona_046,"(9.9281, -84.0907)","(43.6532, -79.3832)","['higher education', 'quality of life', 'career advancement']",female,environmental technician
+persona_047,"(8.9824, -79.5199)","(25.7617, -80.1918)","['trade opportunity', 'family reunification', 'entrepreneurship']",male,logistics coordinator
+persona_048,"(23.1136, -82.3666)","(36.1699, -115.1398)","['political restrictions', 'family reunification', 'economic opportunity']",female,musician
+persona_049,"(18.4861, -69.9312)","(40.7128, -74.006)","['employment', 'family reunification', 'higher wages']",male,supermarket clerk
+persona_050,"(18.5944, -72.3074)","(45.5017, -73.5673)","['earthquake recovery', 'better healthcare', 'family reunification']",female,nursing aide
+persona_051,"(4.711, -74.0721)","(40.4168, -3.7038)","['employment', 'higher education', 'language ties']",female,graphic designer
+persona_052,"(10.4806, -66.9036)","(11.0041, -74.807)","['economic crisis', 'food insecurity', 'medical shortages']",male,pharmacist
+persona_053,"(-0.1807, -78.4678)","(2.1709, -79.9224)","['employment', 'internal displacement spillover', 'urban opportunity']",female,seamstress
+persona_054,"(-12.0464, -77.0428)","(-33.4489, -70.6693)","['employment', 'higher wages', 'career advancement']",male,civil engineer
+persona_055,"(-16.4897, -68.1193)","(-34.6037, -58.3816)","['employment', 'education', 'family networks']",female,textile worker
+persona_056,"(-33.4489, -70.6693)","(-34.6037, -58.3816)","['regional mobility', 'professional opportunity', 'career advancement']",male,journalist
+persona_057,"(-34.9011, -56.1645)","(40.4168, -3.7038)","['higher education', 'language ties', 'quality of life']",female,architect
+persona_058,"(-25.2637, -57.5759)","(23.5558, -46.6396)","['employment', 'industrial jobs', 'remittances']",male,machine operator
+persona_059,"(-34.6037, -58.3816)","(48.8566, 2.3522)","['higher education', 'arts opportunities', 'international experience']",female,dancer
+persona_060,"(-15.7801, -47.9292)","(38.7223, -9.1393)","['language ties', 'professional mobility', 'quality of life']",male,marketing specialist
+persona_061,"(50.4501, 30.5234)","(52.2297, 21.0122)","['conflict', 'temporary protection', 'safety']",female,primary school teacher
+persona_062,"(53.9, 27.5667)","(54.6872, 25.2797)","['political repression', 'safety', 'professional continuity']",male,IT support specialist
+persona_063,"(55.7558, 37.6173)","(41.7151, 44.8271)","['political climate', 'remote work mobility', 'cost of living']",female,UX designer
+persona_064,"(44.7866, 20.4489)","(48.2082, 16.3738)","['employment', 'higher wages', 'regional mobility']",male,bus driver
+persona_065,"(41.3275, 19.8187)","(45.4642, 9.19)","['employment', 'family reunification', 'higher wages']",female,elder care worker
+persona_066,"(42.6977, 23.3219)","(52.52, 13.405)","['skilled work', 'career advancement', 'EU mobility']",male,mechanical engineer
+persona_067,"(44.4268, 26.1025)","(40.4168, -3.7038)","['employment', 'higher wages', 'language learning']",female,hotel receptionist
+persona_068,"(47.4979, 19.0402)","(48.1351, 11.582)","['corporate transfer', 'career advancement', 'regional mobility']",male,automotive technician
+persona_069,"(52.2297, 21.0122)","(53.3498, -6.2603)","['employment', 'tech sector jobs', 'higher wages']",female,cybersecurity analyst
+persona_070,"(50.0755, 14.4378)","(47.3769, 8.5417)","['research opportunities', 'higher wages', 'quality of life']",male,chemist
+persona_071,"(41.9028, 12.4964)","(50.1109, 8.6821)","['employment', 'finance jobs', 'career advancement']",female,compliance officer
+persona_072,"(40.4168, -3.7038)","(52.3676, 4.9041)","['startup opportunities', 'international experience', 'career advancement']",male,product manager
+persona_073,"(38.7223, -9.1393)","(51.5074, -0.1278)","['higher education', 'professional mobility', 'language acquisition']",female,law student
+persona_074,"(53.3498, -6.2603)","(43.2965, 5.3698)","['lifestyle change', 'remote work mobility', 'lower living costs']",male,freelance translator
+persona_075,"(64.1466, -21.9426)","(55.6761, 12.5683)","['higher education', 'specialized training', 'regional mobility']",female,marine biologist
+persona_076,"(59.3293, 18.0686)","(59.9139, 10.7522)","['employment', 'research collaboration', 'quality of life']",male,renewable energy engineer
+persona_077,"(59.9139, 10.7522)","(52.52, 13.405)","['arts opportunities', 'career advancement', 'urban culture']",female,photographer
+persona_078,"(55.6761, 12.5683)","(48.2082, 16.3738)","['employment', 'international organization jobs', 'career advancement']",male,policy analyst
+persona_079,"(60.1699, 24.9384)","(52.3676, 4.9041)","['startup opportunities', 'international experience', 'career growth']",female,game developer
+persona_080,"(56.9496, 24.1052)","(53.3498, -6.2603)","['employment', 'higher wages', 'EU mobility']",male,warehouse supervisor
+persona_081,"(54.6872, 25.2797)","(59.437, 24.7536)","['tech jobs', 'regional mobility', 'career advancement']",female,QA engineer
+persona_082,"(59.437, 24.7536)","(50.8503, 4.3517)","['EU institution jobs', 'career advancement', 'international experience']",male,public affairs assistant
+persona_083,"(39.9334, 32.8597)","(52.2297, 21.0122)","['political climate', 'higher education', 'professional mobility']",female,sociology student
+persona_084,"(35.1856, 33.3823)","(50.1109, 8.6821)","['shipping sector jobs', 'career advancement', 'higher wages']",male,shipping coordinator
+persona_085,"(41.0082, 28.9784)","(48.8566, 2.3522)","['higher education', 'arts opportunities', 'language acquisition']",female,fashion student
+persona_086,"(31.7683, 35.2137)","(52.3676, 4.9041)","['conflict', 'asylum seeking', 'family reunification']",male,carpenter
+persona_087,"(31.9454, 35.9284)","(43.6532, -79.3832)","['higher education', 'professional opportunity', 'diaspora networks']",female,civil engineering student
+persona_088,"(33.8938, 35.5018)","(55.7558, 37.6173)","['employment', 'trade opportunity', 'education']",male,export clerk
+persona_089,"(24.4539, 54.3773)","(51.5074, -0.1278)","['higher education', 'international experience', 'career advancement']",female,MBA student
+persona_090,"(23.5859, 58.4059)","(25.2854, 51.531)","['employment', 'energy sector jobs', 'higher wages']",male,pipefitter
+persona_091,"(29.3759, 47.9774)","(41.0082, 28.9784)","['education', 'regional mobility', 'language learning']",female,medical student
+persona_092,"(26.2235, 50.5876)","(52.52, 13.405)","['skilled work', 'career advancement', 'international experience']",male,network engineer
+persona_093,"(24.7136, 46.6753)","(38.7223, -9.1393)","['higher education', 'quality of life', 'professional transition']",female,urban planning student
+persona_094,"(15.3694, 44.191)","(52.3676, 4.9041)","['conflict', 'humanitarian crisis', 'asylum seeking']",male,baker
+persona_095,"(33.5138, 36.2765)","(45.4654, 9.1859)","['conflict', 'family reunification', 'safety']",female,embroidery worker
+persona_096,"(31.9539, 35.9106)","(52.52, 13.405)","['higher education', 'research opportunities', 'diaspora networks']",male,physics student
+persona_097,"(30.0444, 31.2357)","(41.9028, 12.4964)","['higher education', 'language ties', 'arts opportunities']",female,restoration apprentice
+persona_098,"(36.8065, 10.1815)","(43.2965, 5.3698)","['employment', 'language ties', 'family reunification']",male,port worker
+persona_099,"(36.7538, 3.0588)","(48.8566, 2.3522)","['higher education', 'language ties', 'career advancement']",female,law student
+persona_100,"(33.5731, -7.5898)","(40.4168, -3.7038)","['employment', 'family reunification', 'language learning']",male,tile installer
+persona_101,"(14.9331, -23.5133)","(38.7223, -9.1393)","['language ties', 'employment', 'family reunification']",female,hotel cleaner
+persona_102,"(11.8636, -15.5977)","(43.2965, 5.3698)","['employment', 'fishing decline', 'diaspora networks']",male,dockworker
+persona_103,"(6.3156, -10.8074)","(45.4642, 9.19)","['post-conflict recovery', 'education', 'family support']",female,nursing student
+persona_104,"(8.4657, -13.2317)","(50.8503, 4.3517)","['employment', 'better healthcare', 'family reunification']",male,warehouse operative
+persona_105,"(9.6412, -13.5784)","(48.8566, 2.3522)","['education', 'language ties', 'career advancement']",female,public health student
+persona_106,"(18.0735, -15.9582)","(40.8518, 14.2681)","['employment', 'trade routes', 'household support']",male,fish processor
+persona_107,"(31.6295, -7.9811)","(50.1109, 8.6821)","['skilled work', 'higher wages', 'career advancement']",female,financial auditor
+persona_108,"(32.8872, 13.1913)","(41.9028, 12.4964)","['conflict', 'political instability', 'safety']",male,auto painter
+persona_109,"(13.4549, -16.579)","(40.4168, -3.7038)","['employment', 'tourism jobs', 'family networks']",female,restaurant server
+persona_110,"(37.9838, 23.7275)","(48.8566, 2.3522)","['higher education', 'arts opportunities', 'EU mobility']",male,film editor
+persona_111,"(35.8997, 14.5146)","(50.8503, 4.3517)","['EU institution jobs', 'career advancement', 'international experience']",female,legal assistant
+persona_112,"(35.1856, 33.3823)","(55.6761, 12.5683)","['shipping jobs', 'career advancement', 'higher wages']",male,marine electrician
+persona_113,"(42.5063, 1.5218)","(43.6047, 1.4442)","['education', 'regional mobility', 'career advancement']",female,aerospace intern
+persona_114,"(43.7384, 7.4246)","(45.4642, 9.19)","['career change', 'fashion industry jobs', 'regional mobility']",male,retail merchandiser
+persona_115,"(47.141, 9.5209)","(47.3769, 8.5417)","['higher wages', 'regional mobility', 'professional opportunity']",female,laboratory technician
+persona_116,"(62.0054, -6.7716)","(55.6761, 12.5683)","['higher education', 'specialized training', 'regional mobility']",male,nautical engineering student
+persona_117,"(64.1814, -51.6941)","(56.1629, 10.2039)","['education', 'climate research', 'professional training']",female,research trainee
+persona_118,"(18.1096, -77.2975)","(43.6532, -79.3832)","['employment', 'family reunification', 'higher wages']",male,truck driver
+persona_119,"(13.1939, -59.5432)","(25.7617, -80.1918)","['professional mobility', 'tourism jobs', 'family networks']",female,hospitality supervisor
+persona_120,"(10.6603, -61.5086)","(51.5074, -0.1278)","['higher education', 'professional certification', 'language ties']",male,petroleum engineering student
+persona_121,"(17.1274, -61.8468)","(40.7128, -74.006)","['employment', 'family reunification', 'service sector jobs']",female,front desk clerk
+persona_122,"(15.301, -61.387)","(48.8566, 2.3522)","['higher education', 'language ties', 'career advancement']",male,music student
+persona_123,"(14.0101, -60.9875)","(45.5017, -73.5673)","['education', 'language ties', 'quality of life']",female,nutrition student
+persona_124,"(12.0561, -61.7488)","(34.0522, -118.2437)","['creative industry jobs', 'international experience', 'career growth']",male,sound technician
+persona_125,"(12.9843, -61.2872)","(43.6532, -79.3832)","['family reunification', 'education', 'better healthcare']",female,medical receptionist
+persona_126,"(17.3026, -62.7177)","(25.7617, -80.1918)","['employment', 'tourism sector jobs', 'higher wages']",male,resort maintenance worker
+persona_127,"(18.2206, -63.0686)","(52.3676, 4.9041)","['education', 'Dutch language ties', 'career advancement']",female,aviation management student
+persona_128,"(18.0425, -63.0548)","(48.8566, 2.3522)","['language ties', 'higher education', 'professional opportunity']",male,culinary student
+persona_129,"(18.3358, -64.8963)","(40.7128, -74.006)","['hurricane recovery', 'employment', 'family support']",female,insurance clerk
+persona_130,"(18.3419, -64.9307)","(29.9511, -90.0715)","['employment', 'maritime jobs', 'family networks']",male,port operations assistant
+persona_131,"(-36.8485, 174.7633)","(-33.8688, 151.2093)","['employment', 'higher wages', 'regional mobility']",female,registered nurse
+persona_132,"(-41.2866, 174.7756)","(51.5074, -0.1278)","['higher education', 'professional specialization', 'international experience']",male,public policy student
+persona_133,"(-18.1248, 178.4501)","(-36.8485, 174.7633)","['employment', 'seasonal work', 'family support']",female,fruit packer
+persona_134,"(-9.4438, 159.9498)","(-27.4698, 153.0251)","['education', 'better healthcare', 'climate stress']",male,community health trainee
+persona_135,"(-17.7334, 168.3273)","(-33.8688, 151.2093)","['seasonal work', 'employment', 'remittances']",female,agricultural worker
+persona_136,"(-13.8507, -171.7514)","(-36.8485, 174.7633)","['family reunification', 'employment', 'education']",male,warehouse picker
+persona_137,"(-21.1394, -175.2049)","(-41.2866, 174.7756)","['education', 'family networks', 'quality of life']",female,early childhood education student
+persona_138,"(-21.207, -159.771)","(-36.8485, 174.7633)","['employment', 'service sector jobs', 'regional mobility']",male,hotel porter
+persona_139,"(-17.5516, -149.5585)","(48.8566, 2.3522)","['higher education', 'language ties', 'career advancement']",female,marine tourism student
+persona_140,"(-22.2558, 166.4505)","(43.2965, 5.3698)","['education', 'language ties', 'professional training']",male,electrical apprentice
+persona_141,"(38.9072, -77.0369)","(51.5074, -0.1278)","['corporate transfer', 'international experience', 'career advancement']",female,policy consultant
+persona_142,"(40.7128, -74.006)","(52.52, 13.405)","['startup opportunities', 'creative scene', 'remote work mobility']",male,podcast producer
+persona_143,"(34.0522, -118.2437)","(49.2827, -123.1207)","['film industry jobs', 'quality of life', 'regional mobility']",female,animation artist
+persona_144,"(41.8781, -87.6298)","(29.7604, -95.3698)","['employment', 'energy sector jobs', 'cost of living']",male,industrial electrician
+persona_145,"(29.7604, -95.3698)","(33.4484, -112.074)","['family relocation', 'housing affordability', 'employment']",female,school administrator
+persona_146,"(33.4484, -112.074)","(39.7392, -104.9903)","['outdoor lifestyle', 'career change', 'quality of life']",male,park ranger trainee
+persona_147,"(39.7392, -104.9903)","(47.6062, -122.3321)","['tech sector jobs', 'career advancement', 'higher wages']",female,cloud engineer
+persona_148,"(47.6062, -122.3321)","(37.7749, -122.4194)","['startup opportunities', 'career growth', 'innovation ecosystem']",male,machine learning engineer
+persona_149,"(37.7749, -122.4194)","(36.1699, -115.1398)","['cost of living', 'remote work mobility', 'housing affordability']",female,digital marketing specialist
+persona_150,"(25.7617, -80.1918)","(40.7128, -74.006)","['finance sector jobs', 'career advancement', 'professional networking']",male,insurance analyst
+persona_151,"(45.4215, -75.6972)","(43.6532, -79.3832)","['career advancement', 'urban opportunity', 'family relocation']",female,communications officer
+persona_152,"(43.6532, -79.3832)","(45.5017, -73.5673)","['language immersion', 'higher education', 'career development']",male,software sales representative
+persona_153,"(45.5017, -73.5673)","(49.2827, -123.1207)","['quality of life', 'environmental sector jobs', 'regional mobility']",female,sustainability consultant
+persona_154,"(49.2827, -123.1207)","(51.0486, -114.0708)","['housing affordability', 'family relocation', 'employment']",male,survey technician
+persona_155,"(51.0486, -114.0708)","(53.5461, -113.4938)","['energy sector jobs', 'higher wages', 'regional mobility']",female,procurement assistant
+persona_156,"(53.5461, -113.4938)","(45.4215, -75.6972)","['public sector jobs', 'career advancement', 'professional stability']",male,policy researcher
+persona_157,"(64.2008, -149.4937)","(47.6062, -122.3321)","['education', 'better healthcare', 'employment']",female,medical records clerk
+persona_158,"(61.2181, -149.9003)","(39.7392, -104.9903)","['career transition', 'education', 'quality of life']",male,aviation mechanic
+persona_159,"(19.8968, -155.5828)","(34.0522, -118.2437)","['higher education', 'creative industry jobs', 'professional networking']",female,fashion merchandising student
+persona_160,"(21.3069, -157.8583)","(36.1699, -115.1398)","['housing costs', 'hospitality jobs', 'family relocation']",male,event coordinator
+persona_161,"(35.6762, 139.6503)","(1.3521, 103.8198)","['regional headquarters transfer', 'career advancement', 'international experience']",female,supply chain manager
+persona_162,"(34.6937, 135.5023)","(37.5665, 126.978)","['language training', 'corporate mobility', 'career development']",male,sales executive
+persona_163,"(43.0618, 141.3545)","(47.6062, -122.3321)","['higher education', 'research collaboration', 'international experience']",female,oceanography student
+persona_164,"(35.1815, 136.9066)","(48.1351, 11.582)","['automotive sector jobs', 'corporate transfer', 'career advancement']",male,quality control engineer
+persona_165,"(34.3853, 132.4553)","(52.3676, 4.9041)","['higher education', 'peace studies', 'international experience']",female,graduate researcher
+persona_166,"(26.2124, 127.6809)","(13.7563, 100.5018)","['tourism jobs', 'regional mobility', 'language learning']",male,diving instructor
+persona_167,"(22.3964, 114.1095)","(49.2827, -123.1207)","['family reunification', 'higher education', 'quality of life']",female,secondary school student
+persona_168,"(25.2048, 55.2708)","(43.6532, -79.3832)","['higher education', 'professional transition', 'quality of life']",male,business administration student
+persona_169,"(25.2854, 51.531)","(52.52, 13.405)","['research opportunities', 'engineering specialization', 'career growth']",female,materials science researcher
+persona_170,"(24.7136, 46.6753)","(51.9244, 4.4777)","['port logistics jobs', 'professional training', 'international experience']",male,logistics analyst
+persona_171,"(55.7558, 37.6173)","(53.3498, -6.2603)","['tech jobs', 'political climate', 'remote work mobility']",female,frontend developer
+persona_172,"(59.9343, 30.3351)","(48.2082, 16.3738)","['music education', 'arts opportunities', 'international experience']",male,violinist
+persona_173,"(56.8389, 60.6057)","(41.7151, 44.8271)","['cost of living', 'remote work mobility', 'political climate']",female,content strategist
+persona_174,"(43.2389, 76.8897)","(55.6761, 12.5683)","['higher education', 'scholarship', 'career advancement']",male,environmental economics student
+persona_175,"(41.3111, 69.2797)","(50.1109, 8.6821)","['employment', 'banking sector jobs', 'higher wages']",female,financial operations assistant
+persona_176,"(42.8746, 74.5698)","(52.2297, 21.0122)","['education', 'diaspora networks', 'career advancement']",male,dentistry student
+persona_177,"(38.5598, 68.787)","(41.0082, 28.9784)","['employment', 'construction jobs', 'remittances']",female,garment repair worker
+persona_178,"(37.9601, 58.3261)","(23.5859, 58.4059)","['employment', 'trade opportunity', 'higher wages']",male,warehouse loader
+persona_179,"(47.9184, 106.9177)","(49.2827, -123.1207)","['higher education', 'family reunification', 'quality of life']",female,accounting student
+persona_180,"(23.1291, 113.2644)","(37.7749, -122.4194)","['startup opportunities', 'venture capital access', 'career advancement']",male,hardware entrepreneur
+persona_181,"(31.2304, 121.4737)","(50.1109, 8.6821)","['finance jobs', 'international experience', 'career advancement']",female,risk analyst
+persona_182,"(22.5431, 114.0579)","(1.3521, 103.8198)","['regional headquarters jobs', 'higher wages', 'career growth']",male,semiconductor engineer
+persona_183,"(30.5728, 104.0668)","(3.139, 101.6869)","['education', 'lower tuition', 'international exposure']",female,business student
+persona_184,"(30.2741, 120.1551)","(52.3676, 4.9041)","['design sector jobs', 'international experience', 'career advancement']",male,industrial designer
+persona_185,"(34.3416, 108.9398)","(41.9028, 12.4964)","['higher education', 'cultural studies', 'language acquisition']",female,art history student
+persona_186,"(29.563, 106.5516)","(25.033, 121.5654)","['electronics sector jobs', 'career advancement', 'regional mobility']",male,electronics technician
+persona_187,"(30.5928, 114.3055)","(43.6532, -79.3832)","['higher education', 'family reunification', 'quality of life']",female,biostatistics student
+persona_188,"(32.0603, 118.7969)","(47.3769, 8.5417)","['pharmaceutical jobs', 'higher wages', 'research opportunities']",male,process engineer
+persona_189,"(22.5726, 88.3639)","(25.2048, 55.2708)","['employment', 'service sector jobs', 'remittances']",female,retail cashier
+persona_190,"(13.0827, 80.2707)","(52.52, 13.405)","['IT sector jobs', 'career advancement', 'higher wages']",male,cloud solutions architect
+persona_191,"(17.385, 78.4867)","(37.7749, -122.4194)","['tech sector jobs', 'startup opportunities', 'career growth']",female,AI engineer
+persona_192,"(18.5204, 73.8567)","(51.5074, -0.1278)","['higher education', 'finance jobs', 'international experience']",male,quantitative finance student
+persona_193,"(12.9716, 77.5946)","(47.3769, 8.5417)","['skilled work', 'career advancement', 'quality of life']",female,embedded systems engineer
+persona_194,"(26.9124, 75.7873)","(24.7136, 46.6753)","['employment', 'construction demand', 'remittances']",male,mason
+persona_195,"(23.0225, 72.5714)","(1.3521, 103.8198)","['trade opportunity', 'entrepreneurship', 'diaspora networks']",female,jewelry trader
+persona_196,"(9.9252, 78.1198)","(3.139, 101.6869)","['employment', 'plantation work', 'family support']",male,rubber estate worker
+persona_197,"(11.0168, 76.9558)","(25.2854, 51.531)","['employment', 'hospitality jobs', 'higher wages']",female,spa therapist
+persona_198,"(15.3173, 75.7139)","(23.5859, 58.4059)","['employment', 'manufacturing jobs', 'remittances']",male,machine assembler
+persona_199,"(24.5854, 73.7125)","(41.0082, 28.9784)","['trade opportunity', 'textile business', 'market expansion']",female,textile wholesaler
+persona_200,"(25.3176, 82.9739)","(38.7223, -9.1393)","['higher education', 'language acquisition', 'career advancement']",male,heritage conservation student
